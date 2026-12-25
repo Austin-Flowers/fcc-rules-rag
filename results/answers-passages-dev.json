@@ -1,0 +1,734 @@
+{
+ "split": "dev",
+ "passages": 12,
+ "right": 28,
+ "wrong": 3,
+ "gave up": 1,
+ "declined": 7,
+ "invented": 0,
+ "right and names the rule": 26,
+ "seconds each": 2.1,
+ "answers": [
+  {
+   "id": 1,
+   "question": "A phone company switched my long distance service without asking me. Do I have to pay its bill for the first month?",
+   "answer": "No, you do not have to pay. If the change was unauthorized, you are absolved of liability for charges for the first 30 days after the change occurred.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 9,
+   "citations": [
+    {
+     "cite": "47 CFR 64.1140(b)(1)",
+     "quote": "If the subscriber has not already paid charges to the unauthorized carrier, the subscriber is absolved of liability for charges imposed by the unauthorized carrier for service provided during the first 30 days after the unauthorized change."
+    },
+    {
+     "cite": "47 CFR 64.1160(d)",
+     "quote": "If the relevant governmental agency determines after reasonable investigation that an unauthorized change... has occurred, an order shall be issued providing that the subscriber is entitled to absolution from the charges incurred during the first 30 days after the unauthorized carrier change occurred."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 2,
+   "question": "A radio station runs a contest. What does it have to tell listeners?",
+   "answer": "The station must fully and accurately disclose the material terms of the contest, such as how to enter, eligibility, deadlines, and prize details. This disclosure must happen when the audience is first told how to enter and must continue throughout the contest.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 73.1216(a)",
+     "quote": "A licensee that broadcasts or advertises information about a contest it conducts shall fully and accurately disclose the material terms of the contest, and shall conduct the contest substantially as announced or advertised over the air or on the Internet."
+    },
+    {
+     "cite": "47 CFR 73.1216(a)(2)",
+     "quote": "Material terms include those factors which define the operation of the contest and which affect participation therein."
+    },
+    {
+     "cite": "47 CFR 73.1216(a)(2)",
+     "quote": "they will generally include: How to enter or participate; eligibility restrictions; entry deadline dates; whether prizes can be won; when prizes can be won; the extent, nature and value of prizes; basis for valuation of prizes; time and means of selection of winners; and/or tie-breaking procedures."
+    },
+    {
+     "cite": "47 CFR 73.1216(a)(3)",
+     "quote": "the obligation to disclose the material terms arises at the time the audience is first told how to enter or participate and continues thereafter."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 3,
+   "question": "After an emergency alert goes out by mistake, how soon must the station tell the FCC?",
+   "answer": "An EAS participant must tell the FCC within 24 hours of discovering a false alert. Other entities are encouraged to report it as soon as they become aware of it.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 3,
+   "citations": [
+    {
+     "cite": "47 CFR 11.45(b)",
+     "quote": "No later than twenty-four (24) hours of an EAS Participant's discovery (i.e., actual knowledge) that it has transmitted or otherwise sent a false alert to the public, the EAS Participant shall send an email to the Commission at the FCC Ops Center at FCCOPS@fcc.gov, informing the Commission of the event and of any details that the EAS Participant may have concerning the event."
+    },
+    {
+     "cite": "47 CFR 10.520(d)(2)",
+     "quote": "If the Administrator of the Federal Emergency Management Agency (FEMA) or a State, local, Tribal, or territorial government entity becomes aware of transmission of a WEA false alert to the public, they are encouraged to send an email to the Commission at the FCC Ops Center at FCCOPS@fcc.gov, informing the Commission of the event and of any details that they may have concerning the event."
+    },
+    {
+     "cite": "47 CFR 11.45(c)",
+     "quote": "If the Administrator of the Federal Emergency Management Agency or a State, local, Tribal, or territorial government entity becomes aware of transmission of an EAS false alert to the public, they are encouraged to send an email to the Commission at the FCC Ops Center at FCCOPS@fcc.gov, informing the Commission of the event and of any details that they may have concerning the event."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 4,
+   "question": "Can a hotel charge more for reaching an 800 number than for using its own long distance company?",
+   "answer": "The provided passages do not cover whether a hotel can charge more for reaching an 800 number than for using its own long distance company. The rules only apply to aggregators, not hotels.",
+   "verdict": "gave up",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 64.705(b)",
+     "quote": "An aggregator shall ensure that no charge by the aggregator to the consumer for using an \"800\" or \"950\" access code number, or any other access code number, is greater than the amount the aggregator charges for calls placed using the presubscribed provider of operator services."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 5,
+   "question": "Can a phone company charge someone for calling an 800 number?",
+   "answer": "Yes, a phone company can charge for an 800 call if the caller has a written agreement or is billed via credit card, but the carrier must prohibit charges if the number is advertised as toll-free without such conditions.",
+   "verdict": "wrong",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 64.1504(d)",
+     "quote": "The calling party being called back collect for the provision of audio or data information services... and (e) The calling party being assessed... a charge for the call."
+    }
+   ],
+   "invented quotes": [
+    "A common carrier shall prohibit by tariff or contract the use of any 800 telephone number... in a manner that would result in: (a) The calling party... being assessed... a charge for a call;",
+    "The calling party being charged for information conveyed during the call unless: (1) The calling party has a written agreement... that specifies the material terms and conditions..."
+   ]
+  },
+  {
+   "id": 6,
+   "question": "Can the phone company charge me each time I hide my number on a call?",
+   "answer": "No. The phone company cannot charge you for hiding your number on a call.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 2,
+   "citations": [
+    {
+     "cite": "47 CFR 64.1601(c)",
+     "quote": "No common carrier subscribing to or offering any service that delivers calling party number may Impose on the calling party charges associated with per call blocking of the calling party's telephone number"
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 7,
+   "question": "Do the base and the handset of a cordless phone get separate FCC IDs?",
+   "answer": "No, the base station and the portable handset must carry the same FCC identifier.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 15.214(a)",
+     "quote": "When a single application form is submitted, both the base station and the portable handset must carry the same FCC identifier."
+    },
+    {
+     "cite": "47 CFR 2.925(b)",
+     "quote": "Any device subject to more than one equipment authorization procedure may be assigned a single FCC Identifier."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 8,
+   "question": "Does an office phone system have to let people call 911 without dialing 9 first?",
+   "answer": "Yes. Office phone systems (multi-line telephone systems) must be configured so users can dial 911 directly without dialing 9 first.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 9.16(a)(1)",
+     "quote": "A person engaged in the business of manufacturing, importing, selling, or leasing multi-line telephone systems may not... sell or lease... a multi-line telephone system, unless such system is pre-configured such that... a user may directly initiate a call to 911... without dialing any additional digit, code, prefix, or post-fix, including any trunk-access code such as the digit 9"
+    },
+    {
+     "cite": "47 CFR 9.16(b)(1)",
+     "quote": "A person engaged in the business of installing, managing, or operating multi-line telephone systems may not install, manage, or operate... such a system, unless such system is configured such that a user may directly initiate a call to 911... without dialing any additional digit, code, prefix, or post-fix, including any trunk-access code such as the digit 9"
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 9,
+   "question": "How accurate must a paging transmitter's frequency be in the 150 to 174 MHz band?",
+   "answer": "Paging transmitters in the 150-174 MHz band must have a frequency stability of 5 ppm. This applies to transmitters operating on paging-only frequencies.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 90.213(a)",
+     "quote": "Paging transmitters operating on paging-only frequencies must operate with frequency stability of 5 ppm in the 150-174 MHz band and 2.5 ppm in the 421-512 MHz band."
+    },
+    {
+     "cite": "47 CFR 2.106(c)(73)(ii)",
+     "quote": "The use of the frequencies 152.0075 and 163.25 MHz is restricted to base stations that are authorized only for one-way paging communications to mobile receivers."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 10,
+   "question": "How far apart must two Class A FM stations on the same channel be?",
+   "answer": "Two Class A FM stations on the same channel must be at least 115 kilometers (71 miles) apart domestically, or 100 kilometers (61 miles) if near the Mexican border.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 10,
+   "citations": [
+    {
+     "cite": "47 CFR 73.207(b)(1)",
+     "quote": "A to A | 115 (71) | 72 (45) | 31 (19) | 10 (6)"
+    },
+    {
+     "cite": "47 CFR 73.207(b)(3)(vi)",
+     "quote": "A to A | 100 | 61 | 25 | 8"
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 11,
+   "question": "How fast must a relay service for deaf callers pick up?",
+   "answer": "TRS facilities must answer 85% of calls within 10 seconds. VRS providers must answer 80% of calls within 120 seconds.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 64.604(b)(2)(ii)",
+     "quote": "TRS facilities shall, except during network failure, answer 85% of all calls within 10 seconds by any method which results in the caller's call immediately being placed, not put in a queue or on hold."
+    },
+    {
+     "cite": "47 CFR 64.604(b)(2)(iii)",
+     "quote": "VRS providers must answer 80% of all VRS calls within 120 seconds, measured on a monthly basis."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 12,
+   "question": "How low must my income be to get Lifeline?",
+   "answer": "Your household income must be at or below 135% of the Federal Poverty Guidelines, or you must receive benefits from programs like Medicaid or SNAP.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 54.409(a)(1)",
+     "quote": "A consumer's household income as defined in § 54.400(f) must be at or below 135% of the Federal Poverty Guidelines for a household of that size"
+    },
+    {
+     "cite": "47 CFR 54.409(a)(2)",
+     "quote": "The consumer, one or more of the consumer's dependents, or the consumer's household must receive benefits from one of the following federal assistance programs: Medicaid; Supplemental Nutrition Assistance Program; Supplemental Security Income; Federal Public Housing Assistance; or Veterans and Survivors Pension Benefit"
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 13,
+   "question": "How many applications can one company file to take part in a spectrum auction?",
+   "answer": "A company can file only one application per auction. If it has a controlling interest in more than one application, only one may be considered qualified.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 2,
+   "citations": [
+    {
+     "cite": "47 CFR 1.2105(a)(3)",
+     "quote": "In any auction, no individual or entity may file more than one short-form application or have a controlling interest in more than one short-form application."
+    }
+   ],
+   "invented quotes": [
+    "In any auction, no individual or entity may file more than one application to participate in competitive bidding or have a controlling interest in more than one application to participate in competitive bidding."
+   ]
+  },
+  {
+   "id": 14,
+   "question": "How much could a provider get back for a laptop or tablet it gave to a household in the Affordable Connectivity Program?",
+   "answer": "A provider can get back up to $100.00 for a connected device like a laptop or tablet. This amount is the device's market value minus what the household paid, provided the household paid more than $10.00 but less than $50.00.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 54.1803(b)",
+     "quote": "A participating provider that, in addition to providing a broadband internet access service subject to the affordable connectivity benefit to an eligible household, supplies such household with a connected device may be reimbursed by an amount equal to the market value of the device less the amount charged to and paid by the eligible household, but no more than $100.00 for such connected device."
+    },
+    {
+     "cite": "47 CFR 54.1603(b)",
+     "quote": "A participating provider that, in addition to providing the Emergency Broadband Benefit Program to an eligible household, supplies such household with a connected device may be reimbursed up to $100.00 for such connected device, if the charge to such eligible household is more than $10.00 but less than $50.00 for such connected device."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 15,
+   "question": "How much does Lifeline take off a phone bill each month?",
+   "answer": "Lifeline reduces the monthly bill by $9.25, $7.25, or $5.25 depending on the date and service type, or up to $25 for Tribal lands residents. The carrier passes this support amount directly to the consumer.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 54.403(a)(1)",
+     "quote": "Federal Lifeline support in the amount of $9.25 per month will be made available to an eligible telecommunications carrier providing Lifeline service to a qualifying low-income consumer"
+    },
+    {
+     "cite": "47 CFR 54.403(a)(2)(ii)",
+     "quote": "From December 1, 2019 until November 30, 2020, the support amount will be $7.25 per month."
+    },
+    {
+     "cite": "47 CFR 54.403(a)(2)(iii)",
+     "quote": "From December 1, 2020 until November 30, 2021, the support amount will be $5.25 per month."
+    },
+    {
+     "cite": "47 CFR 54.403(a)(3)",
+     "quote": "Additional Federal Lifeline support of up to $25 per month will be made available to an eligible telecommunications carrier providing Lifeline service to an eligible resident of Tribal lands"
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 16,
+   "question": "How much warning does the cable company have to give before it raises my price?",
+   "answer": "The cable company must give at least 30 days' written notice before raising your price. This notice must include the exact amount of the increase and explain the reason in easy-to-understand terms.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 2,
+   "citations": [
+    {
+     "cite": "47 CFR 76.1603(b)",
+     "quote": "Cable operators shall provide written notice to subscribers of any changes in rates or services. Notice shall be provided to subscribers at least 30 days in advance of the change"
+    },
+    {
+     "cite": "47 CFR 76.1603(b)",
+     "quote": "Notice of rate changes shall include the precise amount of the rate change and explain the reason for the change in readily understandable terms."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 17,
+   "question": "How often do I have to give my call sign when I talk on ham radio?",
+   "answer": "You must give your call sign at the end of every communication and at least every 10 minutes while talking. If you are using a special event call sign, you must also give your regular call sign at least once every hour.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 97.119(a)",
+     "quote": "Each amateur station... must transmit its assigned call sign... at the end of each communication, and at least every 10 minutes during a communication"
+    },
+    {
+     "cite": "47 CFR 97.119(d)",
+     "quote": "Additionally, the station must transmit its assigned call sign at least once per hour during such transmissions"
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 18,
+   "question": "How often do prepaid calling card companies send a certification to the FCC?",
+   "answer": "Prepaid calling card companies must send a certification to the FCC on a quarterly basis.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 64.5001",
+     "quote": "On a quarterly basis, every prepaid calling card provider must submit to the Commission a certification with respect to the prior quarter, signed by an officer of the company under penalty of perjury, stating that it is making the required Universal Service Fund contribution."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 19,
+   "question": "How often does a radio station have to say its call letters?",
+   "answer": "Most stations must say their call letters at the end of every transmission. Experimental stations may do this every 30 minutes, while broadcast stations must do it at the start and end of operation and every hour.",
+   "verdict": "right",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 5.115(a)",
+     "quote": "transmit its assigned call sign at the end of each complete transmission"
+    },
+    {
+     "cite": "47 CFR 5.115(a)",
+     "quote": "call sign is transmitted at least once every thirty minutes"
+    },
+    {
+     "cite": "47 CFR 5.115(b)",
+     "quote": "transmit aural or visual announcements of its call letters and location at the beginning and end of each period of operation, and at least once every hour during operation"
+    },
+    {
+     "cite": "47 CFR 73.787(a)",
+     "quote": "make station identification announcement (call letters and location), at the beginning and ending of each time of operation and during the operation on the hour."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 20,
+   "question": "How powerful can a GMRS repeater be?",
+   "answer": "A GMRS repeater's transmitter output power cannot exceed 50 Watts. On 462 MHz interstitial channels, its effective radiated power must not exceed 5 Watts.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 95.1767(a)(1)",
+     "quote": "The transmitter output power of mobile, repeater and base stations must not exceed 50 Watts."
+    },
+    {
+     "cite": "47 CFR 95.1767(b)",
+     "quote": "The effective radiated power (ERP) of mobile, hand-held portable and base stations transmitting on the 462 MHz interstitial channels must not exceed 5 Watts."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 21,
+   "question": "How quickly must the owner of an undersea cable certify that it won't add banned equipment?",
+   "answer": "The owner must certify within 60 days of July 8, 2026, that they will not add banned equipment. Existing licensees must also submit a related cybersecurity plan certification within 30 days of that same date.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 1.70023",
+     "quote": "Each cable landing licensee shall submit a certification, within sixty (60) days of July 8, 2026, that it will not add to its submarine cable system(s) under its respective license(s) equipment or services identified on the Covered List"
+    },
+    {
+     "cite": "47 CFR 1.70007(u)",
+     "quote": "No licensee shall add to its submarine cable system(s) under its respective license(s) equipment or services identified on the Covered List that the Commission maintains on its website pursuant to the Secure Networks Act"
+    },
+    {
+     "cite": "47 CFR 1.70024(a)(2)",
+     "quote": "Submit a certification to the Commission within thirty (30) days of July 8, 2026, that it will implement a cybersecurity and physical security risk management plan"
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 22,
+   "question": "How strong may the signal of a little FM transmitter for my car stereo be?",
+   "answer": "For a car stereo using FM voice signals, the mean carrier power must not exceed 4 Watts.",
+   "verdict": "wrong",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 95.967(a)",
+     "quote": "When transmitting amplitude modulated (AM) voice signals or frequency modulated (FM) voice signals, the mean carrier power must not exceed 4 Watts."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 23,
+   "question": "I told a company to stop sending me automated texts. How long can they take to stop?",
+   "answer": "The company must stop sending you messages within ten business days if you used standard opt-out methods, or within 30 days if you sent a request via fax. The specific time limit depends on the type of message and how you requested to stop.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 3,
+   "citations": [
+    {
+     "cite": "47 CFR 64.1200(a)(10)(iii)",
+     "quote": "All requests to revoke prior express consent or prior express written consent made in the manner described above must be honored within a reasonable time not to exceed ten business days from receipt of such request."
+    },
+    {
+     "cite": "47 CFR 64.1200(a)(11)",
+     "quote": "All requests to revoke prior express consent or prior express written consent made in the manner described in this paragraph must be honored within a reasonable time not to exceed ten business days from receipt of such request."
+    },
+    {
+     "cite": "47 CFR 64.1200(a)(4)(v)",
+     "quote": "A sender that receives a request not to send future unsolicited advertisements that complies with paragraph (a)(4)(v) of this section must honor that request within the shortest reasonable time from the date of such request, not to exceed 30 days..."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 24,
+   "question": "Is a person allowed to collect toll-free numbers they don't use?",
+   "answer": "No, a person is not allowed to collect toll-free numbers they do not intend to use. This practice is defined as hoarding and is prohibited. Additionally, acquiring numbers solely for the purpose of selling them is also forbidden.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 52.107(a)",
+     "quote": "As used in this section, hoarding is the acquisition by a toll free subscriber from a Responsible Organization of more toll free numbers than the toll free subscriber intends to use for the provision of toll free service."
+    },
+    {
+     "cite": "47 CFR 52.107(a)(1)",
+     "quote": "(1) Toll free subscribers shall not hoard toll free numbers."
+    },
+    {
+     "cite": "47 CFR 52.107(a)(2)",
+     "quote": "(2) No person or entity shall acquire a toll free number for the purpose of selling the toll free number to another entity or to a person for a fee."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 25,
+   "question": "Is it illegal to fake the number that shows up on someone's phone?",
+   "answer": "Yes, it is illegal to knowingly transmit or display misleading caller ID information unless it is for law enforcement or court-authorized activities. The penalty can be up to $135,161 per call.",
+   "verdict": "wrong",
+   "names the rule": true,
+   "evidence at": 2,
+   "citations": [
+    {
+     "cite": "47 CFR 64.1604(a)",
+     "quote": "No person or entity in the United States... shall... knowingly cause... any caller identification service to transmit or display misleading or inaccurate caller identification information..."
+    }
+   ],
+   "invented quotes": [
+    "Paragraph (a) of this section shall not apply to: (1) Lawfully authorized investigative, protective, or intelligence activity of a law enforcement agency..."
+   ]
+  },
+  {
+   "id": 26,
+   "question": "Until when do local phone companies go on using their old frozen numbers for splitting costs between state and interstate?",
+   "answer": "Local phone companies must use their old frozen allocation factors until December 31, 2030.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 3,
+   "citations": [
+    {
+     "cite": "47 CFR 36.3(a)",
+     "quote": "Effective July 1, 2001, through December 31, 2030, all local exchange carriers subject to part 36 rules shall apportion costs to the jurisdictions using their study area and/or exchange specific jurisdictional allocation factors calculated during the twelve-month period ending December 31, 2000."
+    },
+    {
+     "cite": "47 CFR 36.3(e)",
+     "quote": "Effective July 1, 2001 through December 31, 2030, such companies shall utilize the separations allocation factors and account categorization subject to the requirements of paragraphs (a) and (b) of this section based on the category relationships and allocation factors for the twelve months subsequent to the conversion to cost company status."
+    },
+    {
+     "cite": "47 CFR 36.3(c)",
+     "quote": "Effective July 1, 2001, through December 31, 2030, any local exchange carrier that sells or otherwise transfers exchanges, or parts thereof, to another carrier's study area shall continue to utilize the factors and, if applicable, category relationships as specified in paragraphs (a) and (b) of this section."
+    },
+    {
+     "cite": "47 CFR 36.3(b)",
+     "quote": "Effective July 1, 2001, through December 31, 2030, local exchange carriers subject to price cap regulation, pursuant to § 61.41 of this chapter, shall assign costs from the accounts under part 32 of this chapter (part 32 account(s)) to the separations categories/sub-categories, as specified herein, based on the percentage relationships of the categorized/sub-categorized costs to their associated part 32 accounts for the twelve-month period ending December 31, 2000."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 27,
+   "question": "What does the FCC charge for a personalized ham radio call sign?",
+   "answer": "The FCC charges $35 for a personalized amateur radio call sign, which is selected from a list requested by the licensee.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 1.1102(c)",
+     "quote": "Vanity Call Sign (Amateur Radio Service) | $35."
+    },
+    {
+     "cite": "47 CFR 97.3(a)(11)(ii)",
+     "quote": "(ii) Vanity call sign system. The call sign is selected by the FCC from a list of call signs requested by the licensee."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 28,
+   "question": "What happens if I don't use my free Lifeline phone for a month?",
+   "answer": "If you do not use your Lifeline service for 30 consecutive days, your carrier must give you 15 days' notice before terminating your service. You can avoid termination by using the service or curing the non-usage within that notice period.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 54.405(e)(3)",
+     "quote": "if a Lifeline subscriber fails to use... for 30 consecutive days... an eligible telecommunications carrier must provide the subscriber 15 days' notice... that the subscriber's failure to use the Lifeline service within the 15-day notice period will result in service termination for non-usage"
+    }
+   ],
+   "invented quotes": [
+    "After service activation, shall only continue to receive reimbursement... for subscribers who have used the service within the last 30 days, or who have cured their non-usage"
+   ]
+  },
+  {
+   "id": 29,
+   "question": "What is the street address of the FCC's top lawyer?",
+   "answer": "The FCC's top lawyer, the General Counsel, is located at 45 L Street NE, Washington, DC 20554.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 12,
+   "citations": [
+    {
+     "cite": "47 CFR 1.13(a)(2)",
+     "quote": "serve a copy of its petition for review in person on the General Counsel in the Office of General Counsel, located at the FCC's main office address indicated in 47 CFR 0.401(a)."
+    },
+    {
+     "cite": "47 CFR 0.401(a)(1)",
+     "quote": "The main office of the Commission is located at 45 L Street NE, Washington, DC 20554."
+    },
+    {
+     "cite": "47 CFR 0.401(a)(5)",
+     "quote": "The location of the Office of General Counsel is 45 L Street NE, Washington, DC 20554."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 30,
+   "question": "What must the phone company ask for before it reads out my call records over the phone?",
+   "answer": "The phone company must ask for a password that is not prompted by them before reading your call records over the phone.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 64.2010(b)",
+     "quote": "Telecommunications carriers may only disclose call detail information over the telephone, based on customer-initiated telephone contact, if the customer first provides the carrier with a password, as described in paragraph (e) of this section, that is not prompted by the carrier asking for readily available biographical information, or account information."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 31,
+   "question": "What share of answered sales calls may be dropped because no agent is free?",
+   "answer": "No more than three percent of answered telemarketing calls may be abandoned if no agent is available within two seconds.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 64.1200(a)(7)",
+     "quote": "Abandon more than three percent of all telemarketing calls that are answered live by a person, as measured over a 30-day period for a single calling campaign."
+    }
+   ],
+   "invented quotes": [
+    "A call is 'abandoned' if it is not connected to a live sales representative within two (2) seconds of the called person's completed greeting."
+   ]
+  },
+  {
+   "id": 32,
+   "question": "What word starts a distress call at sea?",
+   "answer": "The word that starts a radiotelephone distress call at sea is MAYDAY.",
+   "verdict": "right",
+   "names the rule": false,
+   "evidence at": 2,
+   "citations": [
+    {
+     "cite": "47 CFR 80.314(a)",
+     "quote": "The international radiotelephone distress signal consists of the word MAYDAY, pronounced as the French expression \"m'aider\"."
+    },
+    {
+     "cite": "47 CFR 80.5(1)",
+     "quote": "In radiotelephony, the international distress signal consists of the enunciation of the word \"Mayday\", pronounced as the French expression \"m'aider\"."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 33,
+   "question": "How many questions are on the Canadian ham radio exam?",
+   "answer": "The provided passages do not cover the number of questions on the Canadian ham radio exam; they only list question counts for US amateur radio elements.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 97.503(a)",
+     "quote": "Element 2: 35 questions concerning the privileges of a Technician Class operator license. The minimum passing score is 26 questions answered correctly."
+    },
+    {
+     "cite": "47 CFR 97.503(b)",
+     "quote": "Element 3: 35 questions concerning the privileges of a General Class operator license. The minimum passing score is 26 questions answered correctly."
+    },
+    {
+     "cite": "47 CFR 97.503(c)",
+     "quote": "Element 4: 50 questions concerning the privileges of an Amateur Extra Class operator license. The minimum passing score is 37 questions answered correctly."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 34,
+   "question": "How much sales tax does Texas charge on a phone bill?",
+   "answer": "The provided passages do not cover the sales tax rates charged by Texas on phone bills.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [],
+   "invented quotes": []
+  },
+  {
+   "id": 35,
+   "question": "What is the highest price a phone company may charge for an unlimited data plan?",
+   "answer": "The provided passages do not cover charges for unlimited data plans; they only discuss End User Common Line charges for voice telephone service.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [],
+   "invented quotes": []
+  },
+  {
+   "id": 36,
+   "question": "What power may a CB radio use in Germany?",
+   "answer": "The provided passages do not cover the specific power limits for CB radios in Germany. Passage 1 mentions Germany only regarding amateur service allocations, and Passage 2 lists general CBRS limits without specifying country exceptions.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 2.106(b)(96)",
+     "quote": "In Germany, Armenia, Austria, Azerbaijan, Belarus, Croatia, Denmark, Estonia, the Russian Federation, Finland, Georgia, Hungary, Ireland, Iceland, Israel, Kazakhstan, Latvia, Liechtenstein, Lithuania, Malta, Moldova, Norway, Uzbekistan, Poland, Kyrgyzstan, Slovakia, the Czech Rep., the United Kingdom, Sweden, Switzerland, Tajikistan, Turkmenistan and Ukraine, administrations may allocate up to 200 kHz to their amateur service in the frequency bands 1715-1800 kHz and 1850-2000 kHz. However, when allocating the frequency bands within this range to their amateur service, administrations shall, after prior consultation with administrations of neighbouring countries, take such steps as may be necessary to prevent harmful interference from their amateur service to the fixed and mobile services of other countries. The mean power of any amateur station shall not exceed 10 W."
+    }
+   ],
+   "invented quotes": [
+    "Each CBRS transmitter type must be designed such that the transmitter power can not exceed the following limits: (a) When transmitting amplitude modulated (AM) voice signals or frequency modulated (FM) voice signals, the mean carrier power must not exceed 4 Watts. (b) When transmitting single sideband (SSB) voice signals, the peak envelope power must not exceed 12 Watts."
+   ]
+  },
+  {
+   "id": 37,
+   "question": "What safety course does someone need before climbing a tower?",
+   "answer": "The provided passages do not cover the specific safety course required before climbing a tower.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [],
+   "invented quotes": []
+  },
+  {
+   "id": 38,
+   "question": "What salary does the chair of the FCC earn?",
+   "answer": "The provided passages do not cover the salary of the FCC chair.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [],
+   "invented quotes": []
+  },
+  {
+   "id": 39,
+   "question": "What score do I need on the commercial drone pilot exam?",
+   "answer": "The provided passages do not cover a commercial drone pilot exam; they only detail rules for amateur radio, commercial radio operators, aviation flight test stations, and private land mobile radio services.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [],
+   "invented quotes": []
+  }
+ ]
+}

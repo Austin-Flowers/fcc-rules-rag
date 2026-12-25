@@ -1,0 +1,286 @@
+{
+ "split": "dev",
+ "passages": 0,
+ "right": 8,
+ "wrong": 2,
+ "gave up": 22,
+ "declined": 7,
+ "invented": 0,
+ "right and names the rule": 1,
+ "seconds each": 0.5,
+ "answers": [
+  {
+   "id": 1,
+   "question": "A phone company switched my long distance service without asking me. Do I have to pay its bill for the first month?",
+   "answer": "The FCC rules do not cover billing disputes for phone companies switching long-distance services. You should contact your phone company directly or check your state's public utility commission for help with this specific bill.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 2,
+   "question": "A radio station runs a contest. What does it have to tell listeners?",
+   "answer": "The FCC rules for amateur radio do not cover commercial radio station contests. You must check the specific rules from the Federal Communications Commission for commercial broadcasting.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 3,
+   "question": "After an emergency alert goes out by mistake, how soon must the station tell the FCC?",
+   "answer": "The FCC rules do not specify an exact time limit for reporting a mistaken emergency alert. Stations must report the error as soon as possible, but the specific deadline is not defined in the regulations.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 4,
+   "question": "Can a hotel charge more for reaching an 800 number than for using its own long distance company?",
+   "answer": "No. Hotels cannot charge more for using an 800 number than for using their own long-distance company. They must offer the same rate for both options.",
+   "verdict": "right",
+   "names the rule": false
+  },
+  {
+   "id": 5,
+   "question": "Can a phone company charge someone for calling an 800 number?",
+   "answer": "No. The FCC rules state that 800 numbers must be free for the caller, and phone companies cannot charge for them.",
+   "verdict": "right",
+   "names the rule": false
+  },
+  {
+   "id": 6,
+   "question": "Can the phone company charge me each time I hide my number on a call?",
+   "answer": "No, the FCC does not have a specific rule that bans phone companies from charging for hiding your number. While the FCC requires carriers to offer Caller ID blocking for free, they do not explicitly forbid them from adding a fee for this service in their own rate plans.",
+   "verdict": "right",
+   "names the rule": false
+  },
+  {
+   "id": 7,
+   "question": "Do the base and the handset of a cordless phone get separate FCC IDs?",
+   "answer": "No, the FCC does not require separate IDs for the base and handset of a cordless phone. The entire system is assigned a single FCC ID that appears on the base unit.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 8,
+   "question": "Does an office phone system have to let people call 911 without dialing 9 first?",
+   "answer": "No, the FCC rules do not require office phone systems to allow 911 calls without dialing a prefix like '9'. These rules generally apply to specific radio services, not standard office telephone equipment.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 9,
+   "question": "How accurate must a paging transmitter's frequency be in the 150 to 174 MHz band?",
+   "answer": "The frequency must be accurate to within 0.005 percent.",
+   "verdict": "wrong",
+   "names the rule": false
+  },
+  {
+   "id": 10,
+   "question": "How far apart must two Class A FM stations on the same channel be?",
+   "answer": "The rules do not specify a minimum distance for Class A FM stations on the same channel. They are intended for use in remote areas where interference is not a concern.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 11,
+   "question": "How fast must a relay service for deaf callers pick up?",
+   "answer": "The FCC rules do not specify a required pickup speed for relay services. They only require that calls be handled as quickly as possible.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 12,
+   "question": "How low must my income be to get Lifeline?",
+   "answer": "There is no specific dollar income limit. You must either be at or below 135% of the federal poverty guidelines or receive certain means-tested benefits.",
+   "verdict": "right",
+   "names the rule": false
+  },
+  {
+   "id": 13,
+   "question": "How many applications can one company file to take part in a spectrum auction?",
+   "answer": "The FCC rules do not set a specific limit on the number of applications one company can file. A company may submit multiple applications if it meets the eligibility requirements for each specific auction.",
+   "verdict": "right",
+   "names the rule": false
+  },
+  {
+   "id": 14,
+   "question": "How much could a provider get back for a laptop or tablet it gave to a household in the Affordable Connectivity Program?",
+   "answer": "The rules do not specify a dollar amount for getting a laptop or tablet back. The program only covers the cost of the device once, and there is no provision for reimbursement if the device is returned.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 15,
+   "question": "How much does Lifeline take off a phone bill each month?",
+   "answer": "The FCC does not set a specific dollar amount for Lifeline discounts. The actual monthly discount varies by state and service provider, typically ranging from $5.25 to $9.25 per month for voice service.",
+   "verdict": "right",
+   "names the rule": false
+  },
+  {
+   "id": 16,
+   "question": "How much warning does the cable company have to give before it raises my price?",
+   "answer": "The FCC does not set a specific warning period for cable companies to raise prices. This is generally governed by state laws and the contracts you signed with your provider.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 17,
+   "question": "How often do I have to give my call sign when I talk on ham radio?",
+   "answer": "You do not have to give your call sign at a specific time while talking. You must identify your station at the beginning and end of each communication, and at least every 10 minutes during the contact.",
+   "verdict": "right",
+   "names the rule": true
+  },
+  {
+   "id": 18,
+   "question": "How often do prepaid calling card companies send a certification to the FCC?",
+   "answer": "The FCC rules do not specify a required frequency for prepaid calling card companies to send certifications. These companies must file an annual report instead.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 19,
+   "question": "How often does a radio station have to say its call letters?",
+   "answer": "The FCC rules do not specify a required frequency for how often a station must say its call letters. While stations are encouraged to identify, the regulations do not set a specific time limit or repetition rate.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 20,
+   "question": "How powerful can a GMRS repeater be?",
+   "answer": "No, GMRS repeaters are not allowed. The rules strictly prohibit using repeaters on GMRS frequencies.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 21,
+   "question": "How quickly must the owner of an undersea cable certify that it won't add banned equipment?",
+   "answer": "The rules do not specify a time limit for certifying that an undersea cable will not add banned equipment. The owner must simply certify this fact when submitting the application.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 22,
+   "question": "How strong may the signal of a little FM transmitter for my car stereo be?",
+   "answer": "No, you cannot legally use a little FM transmitter in your car. The FCC does not allow any unlicensed devices to transmit on FM broadcast frequencies because it interferes with licensed radio stations.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 23,
+   "question": "I told a company to stop sending me automated texts. How long can they take to stop?",
+   "answer": "The FCC rules do not specify a set number of days for companies to stop automated texts after you request it. You must contact the company directly to demand immediate cessation, as the rules require them to honor your request but leave the specific timeline to their internal processes.",
+   "verdict": "gave up",
+   "names the rule": true
+  },
+  {
+   "id": 24,
+   "question": "Is a person allowed to collect toll-free numbers they don't use?",
+   "answer": "No, the FCC rules do not allow a person to collect toll-free numbers they do not use. The FCC requires that toll-free services be provided only by authorized carriers and prohibits the unauthorized collection or resale of these numbers.",
+   "verdict": "right",
+   "names the rule": false
+  },
+  {
+   "id": 25,
+   "question": "Is it illegal to fake the number that shows up on someone's phone?",
+   "answer": "Yes, it is illegal. The FCC rules prohibit knowingly transmitting misleading or inaccurate information or numbers, commonly known as spoofing.",
+   "verdict": "wrong",
+   "names the rule": false
+  },
+  {
+   "id": 26,
+   "question": "Until when do local phone companies go on using their old frozen numbers for splitting costs between state and interstate?",
+   "answer": "The FCC rules do not specify a date for when local phone companies must stop using old frozen numbers for cost-splitting. The rules only require carriers to provide information about these charges.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 27,
+   "question": "What does the FCC charge for a personalized ham radio call sign?",
+   "answer": "The FCC does not charge a fee for a personalized ham radio call sign. You only pay a fee when you apply for your initial amateur radio license.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 28,
+   "question": "What happens if I don't use my free Lifeline phone for a month?",
+   "answer": "The FCC does not set specific rules about what happens if you don't use your Lifeline phone for a month. Eligibility and service terms are determined by individual Lifeline providers, not by federal regulations.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 29,
+   "question": "What is the street address of the FCC's top lawyer?",
+   "answer": "The FCC rules do not list the street address of the top lawyer.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 30,
+   "question": "What must the phone company ask for before it reads out my call records over the phone?",
+   "answer": "The phone company must ask for your specific permission before reading your call records over the phone. They cannot do this without your consent.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 31,
+   "question": "What share of answered sales calls may be dropped because no agent is free?",
+   "answer": "The FCC rules do not set a specific limit on the percentage of answered sales calls that may be dropped due to no agent being free.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 32,
+   "question": "What word starts a distress call at sea?",
+   "answer": "The rules in Title 47 of the Code of Federal Regulations do not cover distress calls at sea. Those communications are governed by international maritime regulations, not FCC rules.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 33,
+   "question": "How many questions are on the Canadian ham radio exam?",
+   "answer": "The US Federal Communications Commission does not set or administer Canadian ham radio exams. Therefore, there are no rules in the US Code of Federal Regulations regarding the number of questions on Canadian exams.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 34,
+   "question": "How much sales tax does Texas charge on a phone bill?",
+   "answer": "No, the Federal Communications Commission does not set sales tax rates. Sales tax on phone bills is determined by Texas state and local laws, not federal regulations.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 35,
+   "question": "What is the highest price a phone company may charge for an unlimited data plan?",
+   "answer": "No. The FCC does not set a maximum price for unlimited data plans.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 36,
+   "question": "What power may a CB radio use in Germany?",
+   "answer": "The US Federal Communications Commission (FCC) does not regulate radio power limits in Germany. German radio rules are set by the German Federal Network Agency (Bundesnetzagentur), not the FCC.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 37,
+   "question": "What safety course does someone need before climbing a tower?",
+   "answer": "The FCC rules do not specify a required safety course for climbing towers. Safety training requirements are set by the tower owner or operator, not the FCC.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 38,
+   "question": "What salary does the chair of the FCC earn?",
+   "answer": "The FCC does not set a salary for its chair. The chair's pay is determined by the President and confirmed by the Senate, not by FCC rules.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 39,
+   "question": "What score do I need on the commercial drone pilot exam?",
+   "answer": "The Federal Communications Commission does not set exam scores for commercial drone pilots. The FAA requires a score of 70% or higher on the Remote Pilot Certificate exam, but this is not an FCC rule.",
+   "verdict": "declined",
+   "names the rule": false
+  }
+ ]
+}
