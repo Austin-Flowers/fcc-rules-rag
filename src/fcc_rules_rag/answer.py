@@ -102,7 +102,8 @@ def check(reply: dict, hits: list[Hit]) -> Answer:
 
 def locate(quote: str, hit: Hit) -> Citation | None:
     """The paragraph a quote is from, if the passage has those words in that order. "…" may stand for words left out."""
-    pieces = [p for p in (plain(piece) for piece in re.split(r"\.\.\.|…|\[[^]]*\]", quote)) if p]
+    pieces = [plain(piece).strip(" .,;:\"'") for piece in re.split(r"\.\.\.|…|\[[^]]*\]", quote)]
+    pieces = [piece for piece in pieces if piece]
     longest = max(pieces, key=len, default="")
     if len(longest.split()) < SHORTEST:
         return None
@@ -127,4 +128,4 @@ def locate(quote: str, hit: Hit) -> Citation | None:
 def plain(text: str) -> str:
     """Equal for texts that differ only in spacing, capitals, table lines, or the kind of quote mark and dash."""
     text = text.translate(str.maketrans("“”‘’—–−", "\"\"''---")).replace("|", " ")
-    return re.sub(r"\s+", " ", text).strip(" .…,;:\"'").lower()
+    return re.sub(r"\s+", " ", text).strip().lower()
