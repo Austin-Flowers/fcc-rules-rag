@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 352" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" role="img" aria-label="Search and answer results on the test questions; the same numbers are in the tables below">
+<text x="0.0" y="18" fill="#191919" text-anchor="start" font-weight="600">Is the rule that settles it among the first five passages? (64 questions)</text>
+<text x="198.0" y="50" fill="#191919" text-anchor="end" font-weight="400">Postgres full text</text>
+<rect x="210.0" y="36" width="590.0" height="18" rx="3" fill="#e4e4e4"/>
+<rect x="210.0" y="36" width="101.4" height="18" rx="3" fill="#257de0"/>
+<text x="319.4" y="50" fill="#191919" text-anchor="start" font-weight="400">11</text>
+<text x="198.0" y="84" fill="#191919" text-anchor="end" font-weight="400">BM25</text>
+<rect x="210.0" y="70" width="590.0" height="18" rx="3" fill="#e4e4e4"/>
+<rect x="210.0" y="70" width="175.2" height="18" rx="3" fill="#257de0"/>
+<text x="393.2" y="84" fill="#191919" text-anchor="start" font-weight="400">19</text>
+<text x="198.0" y="118" fill="#191919" text-anchor="end" font-weight="400">BM25 + vectors</text>
+<rect x="210.0" y="104" width="590.0" height="18" rx="3" fill="#e4e4e4"/>
+<rect x="210.0" y="104" width="341.1" height="18" rx="3" fill="#257de0"/>
+<text x="559.1" y="118" fill="#191919" text-anchor="start" font-weight="400">37</text>
+<text x="198.0" y="152" fill="#191919" text-anchor="end" font-weight="400">Vectors</text>
+<rect x="210.0" y="138" width="590.0" height="18" rx="3" fill="#e4e4e4"/>
+<rect x="210.0" y="138" width="442.5" height="18" rx="3" fill="#257de0"/>
+<text x="660.5" y="152" fill="#191919" text-anchor="start" font-weight="400">48</text>
+<text x="198.0" y="186" fill="#191919" text-anchor="end" font-weight="400">Vectors, then a reranker</text>
+<rect x="210.0" y="172" width="590.0" height="18" rx="3" fill="#e4e4e4"/>
+<rect x="210.0" y="172" width="479.4" height="18" rx="3" fill="#257de0"/>
+<text x="697.4" y="186" fill="#191919" text-anchor="start" font-weight="400">52</text>
+<text x="0.0" y="240" fill="#191919" text-anchor="start" font-weight="600">And the answer?</text>
+<text x="198.0" y="272" fill="#191919" text-anchor="end" font-weight="400">9B model from memory</text>
+<rect x="210.0" y="258" width="34.9" height="18" rx="3" fill="#257de0"/>
+<text x="218.0" y="271.5" fill="#ffffff" font-weight="600">4</text>
+<rect x="246.9" y="258" width="81.0" height="18" rx="3" fill="#9cc6f5"/>
+<text x="254.9" y="271.5" fill="#191919" font-weight="600">9</text>
+<rect x="329.8" y="258" width="431.3" height="18" rx="3" fill="#c9c9c9"/>
+<text x="337.8" y="271.5" fill="#191919" font-weight="600">47</text>
+<rect x="763.1" y="258" width="34.9" height="18" rx="3" fill="#ec4647"/>
+<text x="771.1" y="271.5" fill="#ffffff" font-weight="600">4</text>
+<text x="198.0" y="306" fill="#191919" text-anchor="end" font-weight="400">The same with passages</text>
+<rect x="210.0" y="292" width="468.2" height="18" rx="3" fill="#257de0"/>
+<text x="218.0" y="305.5" fill="#ffffff" font-weight="600">51</text>
+<rect x="680.2" y="292" width="25.7" height="18" rx="3" fill="#9cc6f5"/>
+<text x="688.2" y="305.5" fill="#191919" font-weight="600">3</text>
+<rect x="707.8" y="292" width="62.5" height="18" rx="3" fill="#c9c9c9"/>
+<text x="715.8" y="305.5" fill="#191919" font-weight="600">7</text>
+<rect x="772.3" y="292" width="25.7" height="18" rx="3" fill="#ec4647"/>
+<text x="780.3" y="305.5" fill="#ffffff" font-weight="600">3</text>
+<rect x="210.0" y="330" width="11" height="11" rx="2" fill="#257de0"/>
+<text x="227.0" y="340" fill="#666666" text-anchor="start" font-weight="400">right, and names the rule</text>
+<rect x="420.0" y="330" width="11" height="11" rx="2" fill="#9cc6f5"/>
+<text x="437.0" y="340" fill="#666666" text-anchor="start" font-weight="400">right, by another rule or none</text>
+<rect x="665.0" y="330" width="11" height="11" rx="2" fill="#c9c9c9"/>
+<text x="682.0" y="340" fill="#666666" text-anchor="start" font-weight="400">no answer</text>
+<rect x="763.0" y="330" width="11" height="11" rx="2" fill="#ec4647"/>
+<text x="780.0" y="340" fill="#666666" text-anchor="start" font-weight="400">wrong</text>
+</svg>

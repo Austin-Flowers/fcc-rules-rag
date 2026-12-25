@@ -1,0 +1,1397 @@
+{
+ "split": "test",
+ "passages": 12,
+ "right": 54,
+ "wrong": 3,
+ "gave up": 7,
+ "declined": 13,
+ "invented": 0,
+ "right and names the rule": 51,
+ "seconds each": 2.0,
+ "answers": [
+  {
+   "id": 40,
+   "question": "A broadcaster gets the monthly emergency alert test. How long does it have to pass it on?",
+   "answer": "Broadcasters must transmit the monthly test within 60 minutes of receipt. Wireless providers must distribute it within 24 hours.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 11.61(a)(1)(i)",
+     "quote": "These monthly tests must be transmitted within 60 minutes of receipt by EAS Participants in an EAS Local Area or State."
+    },
+    {
+     "cite": "47 CFR 10.350(a)(5)",
+     "quote": "A Participating CMS Provider shall distribute an RMT within its WEA coverage area within 24 hours of receipt by the CMS Provider Gateway unless pre-empted by actual alert traffic or unable due to an unforeseen condition."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 41,
+   "question": "A town is slow to approve new antennas on an existing tower. How many days does it have?",
+   "answer": "A town has 60 days to approve the request. This time can be paused if the town says the application is incomplete.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 8,
+   "citations": [
+    {
+     "cite": "47 CFR 1.6100(c)(3)",
+     "quote": "The 60-day period begins to run when the application is filed, and may be tolled only by mutual agreement or in cases where …"
+    },
+    {
+     "cite": "47 CFR 1.6100(c)(2)",
+     "quote": "Within 60 days of the date on which an applicant submits a request seeking approval under this section, the State or local government shall approve the application unless it determines that the application is not covered by this section."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 42,
+   "question": "At what time of night may TV stations start showing indecent material?",
+   "answer": "TV stations may start showing indecent material at 10 p.m.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 73.3999(b)",
+     "quote": "No licensee of a radio or television broadcast station shall broadcast on any day between 6 a.m. and 10 p.m. any material which is indecent."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 43,
+   "question": "Can I use my ham radio to do business for my employer?",
+   "answer": "Generally, no. You cannot use your ham radio for business on behalf of your employer, except for specific emergency drills. For non-government drills, you are limited to one hour per week, or up to 72 hours twice a year.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 97.113(a)(3)(ii)",
+     "quote": "(ii) An amateur operator may notify other amateur operators of the availability for sale or trade of apparatus normally used in an amateur station, provided that such activity is not conducted on a regular basis."
+    }
+   ],
+   "invented quotes": [
+    "No amateur station shall transmit: Communications in which the station licensee or control operator has a pecuniary interest, including communications on behalf of an employer, with the following exceptions: (i) A station licensee or station control operator may participate on behalf of an employer in an emergency preparedness or disaster readiness test or drill, limited to the duration and scope of such test or drill, and operational testing immediately prior to such test or drill. Tests or drills that are not government-sponsored are limited to a total time of one hour per week; except that no more than twice in any calendar year, they may be conducted for a period not to exceed 72 hours."
+   ]
+  },
+  {
+   "id": 44,
+   "question": "Can a radio host put my phone call on the air without telling me?",
+   "answer": "No, a radio host must tell you before broadcasting your call unless you already know or should know it is happening. This rule applies to Part 73 radio broadcast services.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 73.1206",
+     "quote": "Before recording a telephone conversation for broadcast, or broadcasting such a conversation simultaneously with its occurrence, a licensee shall inform any party to the call of the licensee's intention to broadcast the conversation, except where such party is aware, or may be presumed to be aware from the circumstances of the conversation, that it is being or likely will be broadcast."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 45,
+   "question": "Do I need a license for the radio in my small plane?",
+   "answer": "Yes, aviation stations generally need an FCC license individually or by fleet. However, you do not need an individual license if your plane does not make international flights and is not required by treaty to carry a radio.",
+   "verdict": "wrong",
+   "names the rule": true,
+   "evidence at": 2,
+   "citations": [
+    {
+     "cite": "47 CFR 87.18(a)",
+     "quote": "Except as noted in paragraph (b) of this section, stations in the aviation service must be licensed by the FCC either individually or by fleet."
+    },
+    {
+     "cite": "47 CFR 87.18(b)",
+     "quote": "An aircraft station is licensed by rule and does not need an individual license issued by the FCC if the aircraft station is not required by statute, treaty, or agreement to which the United States is signatory to carry a radio, and the aircraft station does not make international flights or communications."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 46,
+   "question": "Do TV stations need a phone number that people in town can call for free?",
+   "answer": "Yes, TV stations must have a local number in their community or a toll-free number.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 73.1125",
+     "quote": "Each AM, FM, TV, and Class A TV broadcast station shall maintain a local telephone number in its community of license or a toll-free number."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 47,
+   "question": "Do the coverage maps that mobile companies send to the FCC have to show service indoors or outdoors?",
+   "answer": "No, the maps must show outdoor coverage only. They must include on-street, pedestrian, and in-vehicle usage.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 1.7004(c)(5)",
+     "quote": "Propagation maps submitted by providers must depict outdoor coverage, to include both on-street or pedestrian stationary usage, and in-vehicle mobile usage."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 48,
+   "question": "Does every radio on a ship need its own license?",
+   "answer": "No, one license covers all transmitting equipment on a vessel. Some stations, like those on domestic voyages, are licensed by rule and do not need an individual FCC license.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 80.13(b)",
+     "quote": "One ship station license will be granted for operation of all maritime services transmitting equipment on board a vessel."
+    },
+    {
+     "cite": "47 CFR 80.13(c)",
+     "quote": "A ship station is licensed by rule and does not need an individual license issued by the FCC if the ship station is not subject to the radio equipment carriage requirements of any statute, treaty or agreement to which the United States is signatory, the ship station does not travel to foreign ports, and the ship station does not make international communications."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 49,
+   "question": "For how long can an international carrier keep its notice about a foreign affiliate secret?",
+   "answer": "An international carrier can keep its notice secret for the first 20 days after filing.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 63.11(i)",
+     "quote": "A carrier that files a prior notification pursuant to paragraph (a) of this section may request confidential treatment of its filing, pursuant to § 0.459 of this chapter, for the first twenty (20) days after filing."
+    },
+    {
+     "cite": "47 CFR 1.70009(i)",
+     "quote": "A licensee that files a prior notification pursuant to paragraph (a) of this section may request confidential treatment of its filing, pursuant to § 0.459 of this chapter, for the first twenty (20) days after filing."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 50,
+   "question": "For how many years is a ham radio license good?",
+   "answer": "A ham radio license is normally good for 10 years.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 97.25",
+     "quote": "An amateur service license is normally granted for a 10-year term."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 51,
+   "question": "How big must a phone outage be before the company has to report it?",
+   "answer": "A phone outage must last at least 30 minutes and affect at least 900,000 user minutes, 667 OC3 minutes, or a special facility like 911. Providers must notify the FCC within 120 minutes (2 hours) for most services, but within 240 minutes (4 hours) for interconnected VoIP if it affects 911. The initial report is due within 72 hours.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 2,
+   "citations": [
+    {
+     "cite": "47 CFR 4.9(a)",
+     "quote": "All cable communications providers shall submit electronically a Notification to the Commission within 120 minutes of discovering that they have experienced on any facilities that they own, operate, lease, or otherwise utilize, an outage of at least 30 minutes duration that: (1) Potentially affects at least 900,000 user minutes of telephony service; (2) Affects at least 667 OC3 minutes; (3) Potentially affects any special offices and facilities... or (4) Potentially affects a 911 special facility..."
+    },
+    {
+     "cite": "47 CFR 4.9(e)(1)",
+     "quote": "All wireless service providers shall submit electronically a Notification to the Commission within 120 minutes of discovering that they have experienced on any facilities that they own, operate, lease, or otherwise utilize, an outage of at least 30 minutes duration: (i) Of a Mobile Switching Center (MSC); (ii) That potentially affects at least 900,000 user minutes of either telephony and associated data... service or paging service; (iii) That affects at least 667 OC3 minutes..."
+    },
+    {
+     "cite": "47 CFR 4.9(f)",
+     "quote": "All wireline communications providers shall submit electronically a Notification to the Commission within 120 minutes of discovering that they have experienced on any facilities that they own, operate, lease, or otherwise utilize, an outage of at least 30 minutes duration that: (1) Potentially affects at least 900,000 user minutes of either telephony or paging; (2) Affects at least 667 OC3 minutes; (3) Potentially affects any special offices and facilities... or (4) Potentially affects a 911 special facility..."
+    },
+    {
+     "cite": "47 CFR 4.9(g)(1)(ii)",
+     "quote": "All interconnected VoIP service providers shall submit electronically a Notification to the Commission: (i) Within 240 minutes... of discovering... an outage of at least 30 minutes duration that potentially affects a 911 special facility... or (ii) Within 24 hours... of discovering... an outage of at least 30 minutes duration: (A) That potentially affects at least 900,000 user minutes of interconnected VoIP service and results in complete loss of service..."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 52,
+   "question": "How early must a wireless licensee ask for more time when its station has gone off the air?",
+   "answer": "A licensee must request authority at least 10 days before the temporary operation starts or send notification no later than the 10th day of the limited operation.",
+   "verdict": "wrong",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 73.1615(d)(1)",
+     "quote": "The request is to be made at least 10 days prior to the date on which the temporary operation is to commence."
+    },
+    {
+     "cite": "47 CFR 73.850(d)",
+     "quote": "notification is sent to the Commission in Washington, DC, Attention: Audio Division, Media Bureau, no later than the 10th day of limited or discontinued operation."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 53,
+   "question": "How far below its licensed power may an AM station run?",
+   "answer": "An AM station may not run less than 90% of its licensed power.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 73.1560(a)(1)",
+     "quote": "the antenna input power of an AM station... must be maintained as near as practicable to the authorized antenna input power and may not be less than 90 percent nor greater than 105 percent of the authorized power."
+    },
+    {
+     "cite": "47 CFR 73.1560(b)",
+     "quote": "the transmitter output power of an FM station... may not be less than 90% nor more than 105% of the authorized power."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 54,
+   "question": "How long before a general election do stations have to give candidates their cheapest ad price?",
+   "answer": "Stations must offer the lowest unit charge to candidates during the 60 days before a general election.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 73.1942(a)(1)",
+     "quote": "During the 60 days preceding the date of a general or special election in …"
+    },
+    {
+     "cite": "47 CFR 73.1942(a)(1)",
+     "quote": "During the 60 days preceding the date of a general or special election in which such person is a candidate, the lowest unit charge of the station for the same class and amount of time for the same period."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 55,
+   "question": "How long can a CB conversation go on?",
+   "answer": "A CBRS conversation must be limited to no more than five minutes. Operators must wait at least one minute before transmitting again on the same channel.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 95.957(a)",
+     "quote": "the operator of a CBRS station must limit each on-air conversation with the operators of other CBRS stations to no more than five minutes."
+    },
+    {
+     "cite": "47 CFR 95.957(a)",
+     "quote": "After an on-air conversation has ended, the operator of a CBRS station must not transmit again on the same channel for at least one minute."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 56,
+   "question": "How long can a mobile carrier leave an unused email domain on the FCC's list of wireless domain names?",
+   "answer": "A mobile carrier must remove an unused email domain from the FCC's list within 6 months of placing it on the list or its last date of use.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 64.3100(f)(2)",
+     "quote": "Remove any domain name that has not been issued to subscribers or is no longer in use within 6 months of placing it on the list or last date of use"
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 57,
+   "question": "How long can a power company take to decide whether I may attach my cable to its poles?",
+   "answer": "A power company must decide within 45 days for standard orders, 60 days for Mid-Sized Orders, or 90 days for Large Orders. If you choose the one-touch make-ready option, the decision must be made within 15 days, 30 days, or 45 days depending on the order size.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 2,
+   "citations": [
+    {
+     "cite": "47 CFR 1.1411(d)(2)",
+     "quote": "A utility shall respond to the new attacher either by granting access or, consistent with § 1.1403(b), denying access within 45 days of receipt of a complete application to attach facilities to its utility poles (or within 60 days in the case of Mid-Sized Orders or within 90 days in the case of Large Orders as described in paragraph (h) of this section)."
+    },
+    {
+     "cite": "47 CFR 1.1411(k)(2)",
+     "quote": "The utility shall review on the merits a complete application requesting one-touch make-ready and respond to the new attacher either granting or denying an application within 15 days of the utility's receipt of a complete application (or within 30 days in the case of Mid-Sized Orders or within 45 days in the case of Large Orders as described in paragraph (h) of this section)."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 58,
+   "question": "How long can the cable company let me wait on the phone before someone answers?",
+   "answer": "Under normal conditions, the wait time must not exceed 30 seconds, and this must happen at least 90% of the time.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 76.309(c)(1)(ii)",
+     "quote": "Under normal operating conditions, telephone answer time by a customer representative, including wait time, shall not exceed thirty (30) seconds when the connection is made."
+    },
+    {
+     "cite": "47 CFR 76.309(c)(1)(ii)",
+     "quote": "These standards shall be met no less than ninety (90) percent of the time under normal operating conditions, measured on a quarterly basis."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 59,
+   "question": "How long do I have to ask the FCC to rethink a decision?",
+   "answer": "The provided passages do not cover a general rule for asking the FCC to rethink a decision; they only specify time limits for specific actions like withdrawing a waiver (10 days), the Commission reconsidering on its own (30 days), filing appeals (90 days), or filing petitions to deny (30 days or 90 days depending on the case).",
+   "verdict": "gave up",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 73.3603(b)",
+     "quote": "The waiver previously executed by the parties shall be considered in effect unless within 10 days of the service of such information the waiver is withdrawn."
+    },
+    {
+     "cite": "47 CFR 1.108",
+     "quote": "The Commission may, on its own motion, reconsider any action made or taken by it within 30 days from the date of public notice of such action."
+    },
+    {
+     "cite": "47 CFR 1.1870(h)",
+     "quote": "Appeals of the findings of fact and conclusions of law or remedies must be filed by the complainant within ninety (90) days of receipt from the Commission of the letter required by § 1.1870(g)."
+    },
+    {
+     "cite": "47 CFR 73.3584(d)",
+     "quote": "A party in interest may file a Petition to Deny any application that proposes reclassification of a Class C authorization to Class C0 not later than 30 days after issuance of an order to show cause by the Commission notifying the affected licensee of the proposed reclassification."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 60,
+   "question": "How long does a company get to build a new radio station once it has the permit?",
+   "answer": "The time limit depends on the service type. Private land mobile stations in specific bands have 12 months, while TV and AM/FM broadcast stations have three years. Some auxiliary stations have 12 or 18 months. Licensees may sometimes request extensions.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 2,
+   "citations": [
+    {
+     "cite": "47 CFR 90.551",
+     "quote": "Each station authorized under this subpart to operate in the 769-775 MHz and 799-805 MHz frequency bands must be constructed and placed into operation within 12 months from the date of grant of the authorization, except for State channels."
+    },
+    {
+     "cite": "47 CFR 73.3598(a)",
+     "quote": "each original construction permit... shall specify a period of three years from the date of issuance of the original construction permit within which construction shall be completed and application for license filed."
+    },
+    {
+     "cite": "47 CFR 74.34(a)",
+     "quote": "Each aural and television broadcast auxiliary station... must be in operation within 18 months from the initial date of grant."
+    },
+    {
+     "cite": "47 CFR 74.34(b)",
+     "quote": "Each remote pickup broadcast auxiliary station... must be in operation within 12 months from the initial date of grant."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 61,
+   "question": "How long does a company have to respect it when I ask not to be called anymore?",
+   "answer": "Companies must honor your request within ten business days. National registry registrations must be honored indefinitely.",
+   "verdict": "wrong",
+   "names the rule": true,
+   "evidence at": 2,
+   "citations": [
+    {
+     "cite": "47 CFR 64.1200(d)(3)",
+     "quote": "Persons or entities making such calls (or on whose behalf such calls are made) must honor a residential subscriber's do-not-call request within a reasonable time from the date such request is made. This period may not exceed ten (10) business days from the receipt of such request."
+    },
+    {
+     "cite": "47 CFR 64.1200(c)(2)",
+     "quote": "Such do-not-call registrations must be honored indefinitely, or until the registration is cancelled by the consumer or the telephone number is removed by the database administrator."
+    },
+    {
+     "cite": "47 CFR 64.1200(a)(10)(iii)",
+     "quote": "All requests to revoke prior express consent or prior express written consent made in the manner described above must be honored within a reasonable time not to exceed ten business days from receipt of such request."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 62,
+   "question": "How long does the FCC's lawyer have to respond when someone asks for their legal costs back?",
+   "answer": "The provided passages do not cover how long the FCC's lawyer has to respond to a request for legal costs back; they only describe how search and review fees are calculated.",
+   "verdict": "gave up",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 0.467(a)(1)",
+     "quote": "an hourly fee shall be charged for recovery of the full, allowable direct costs of searching for and reviewing records requested"
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 63,
+   "question": "How long should it take to move my phone number to a new company?",
+   "answer": "A simple port request must be completed within one business day. However, the time it takes for the new company to fully deploy the number in their network can range from 30 days to 180 days depending on the type of switch used.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 3,
+   "citations": [
+    {
+     "cite": "47 CFR 52.35(a)",
+     "quote": "All telecommunications carriers required by the Commission to port telephone numbers must complete a simple wireline-to-wireline or simple intermodal port request within one business day unless a longer period is requested by the new provider or by the customer."
+    },
+    {
+     "cite": "47 CFR 52.35(a)",
+     "quote": "Any simple port LSRs received after this time will be considered received on the following business day at 8 a.m. local time."
+    },
+    {
+     "cite": "47 CFR 52.23(c)",
+     "quote": "Beginning January 1, 1999, all LECs must make a long-term database method for number portability available within six months after a specific request by another telecommunications carrier in areas in which that telecommunications carrier is operating or plans to operate."
+    }
+   ],
+   "invented quotes": [
+    "After November 24, 2003, a covered CMRS provider must deploy number portability in additional switches serving the 100 largest MSAs upon request within the following time frames: (A) For remote switches supported by a host switch equipped for portability, within 30 days; (B) For switches that require software but not hardware changes to provide portability, within 60 days; (C) For switches that require hardware changes to provide portability, within 180 days; and (D) For switches not capable of portability that must be replaced, within 180 days."
+   ]
+  },
+  {
+   "id": 64,
+   "question": "How many examiners must be there for a ham radio exam?",
+   "answer": "At least 3 Volunteer Examiners (VEs) must administer the exam.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 2,
+   "citations": [
+    {
+     "cite": "47 CFR 97.509(a)",
+     "quote": "Each examination for an amateur operator license must be administered by a team of at least 3 VEs at an examination session coordinated by a VEC."
+    },
+    {
+     "cite": "47 CFR 97.509(i)",
+     "quote": "When the examinee is credited for all examination elements required for the operator license sought, 3 VEs must certify that the examinee is qualified for the license grant."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 65,
+   "question": "How many megahertz does a license for the 1670 MHz band give?",
+   "answer": "A license for the 1670-1675 MHz band gives 5 megahertz of spectrum.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 4,
+   "citations": [
+    {
+     "cite": "47 CFR 27.11(g)",
+     "quote": "Initial authorizations for the 1670-1675 MHz band shall be for 5 megahertz of spectrum in accordance with § 27.5(f)."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 66,
+   "question": "How many minutes of ads per hour can a TV station put into kids' shows on Saturday?",
+   "answer": "A TV station can air up to 10.5 minutes of ads per hour in kids' shows on Saturday.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 73.670(a)",
+     "quote": "No commercial television broadcast station licensee shall air more than 10.5 minutes of commercial matter per hour during children's programming on weekends"
+    },
+    {
+     "cite": "47 CFR 76.225(a)",
+     "quote": "No cable operator shall air more than 10.5 minutes of commercial matter per hour during children's programming on weekends"
+    },
+    {
+     "cite": "47 CFR 25.701(e)(1)",
+     "quote": "No DBS provider shall air more than 10.5 minutes of commercial matter per hour during children's programming on weekends"
+    },
+    {
+     "cite": "47 CFR 25.701(e)(3)",
+     "quote": "Note 2 to paragraph (e): For purposes of this section, children's programming refers to programs originally produced and broadcast primarily for an audience of children 12 years old and younger."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 67,
+   "question": "How many people does the wireless industry group CTIA get to put on the committee that picks the upper C-band clearinghouse?",
+   "answer": "CTIA gets to appoint two members to the selection committee.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 27.1414(a)",
+     "quote": "Representatives of CTIA shall be eligible to appoint two members to a selection committee for the Upper C-band Clearinghouse."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 68,
+   "question": "How many questions do I need to get right to pass the beginner's ham radio test?",
+   "answer": "You need to answer 26 out of 35 questions correctly to pass the Technician Class test.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 97.503(a)",
+     "quote": "Element 2: 35 questions concerning the privileges of a Technician Class operator license. The minimum passing score is 26 questions answered correctly."
+    },
+    {
+     "cite": "47 CFR 97.501(c)",
+     "quote": "(c) Technician Class operator: Element 2."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 69,
+   "question": "How many votes does it take for the universal service administrator's board to change a budget one of its committees wrote?",
+   "answer": "It takes a two-thirds vote of a quorum of the Board to change a committee's budget.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 54.705(d)(2)",
+     "quote": "The Board shall not modify the budgets prepared by the Committees of the Board unless such modification is approved by a two-thirds vote of a quorum of the Board, as defined in the Administrator's by-laws."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 70,
+   "question": "How many watts can a CB radio put out on AM?",
+   "answer": "A CB radio can put out a maximum of 4 watts on AM voice signals.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 95.967(a)",
+     "quote": "When transmitting amplitude modulated (AM) voice signals or frequency modulated (FM) voice signals, the mean carrier power must not exceed 4 Watts."
+    },
+    {
+     "cite": "47 CFR 95.967",
+     "quote": "Each CBRS transmitter type must be designed such that the transmitter power can not exceed the following limits:"
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 71,
+   "question": "How many years does a radio station's license run before it has to be renewed?",
+   "answer": "Ordinarily, a radio station's license runs for 8 years before it must be renewed. International broadcast stations also have a normal period of 8 years.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 73.1020(a)",
+     "quote": "Both radio and TV broadcasting stations will ordinarily be renewed for 8 years."
+    },
+    {
+     "cite": "47 CFR 73.733",
+     "quote": "All international broadcast station licenses... will be issued for a normal period of 8 years expiring November 1."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 72,
+   "question": "How much extra per minute can be added to the price of a call from jail to cover what the jail spends on it?",
+   "answer": "Providers can add up to $0.02 per minute to cover jail costs.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 64.6030(d)",
+     "quote": "Providers may charge up to an additional $0.02 per minute above the audio and video Incarcerated People's Communications Services rate caps in paragraphs (b) and (c) of this section to recover the costs that a Correctional Facility may incur in making Incarcerated People's Communications Services available."
+    },
+    {
+     "cite": "47 CFR 64.6110(b)",
+     "quote": "Providers must clearly label the Facility-Related Rate Component... identified in § 64.6030(d) as a separate line item on Consumer bills for the recovery of permissible facility-related costs contained in Site Commission payments."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 73,
+   "question": "How much radio energy may a phone put into a worker's whole body?",
+   "answer": "A phone may put into a worker's whole body a rate of 0.4 W/kg averaged over time.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 2,
+   "citations": [
+    {
+     "cite": "47 CFR 1.1310(b)",
+     "quote": "The SAR limits for occupational/controlled exposure are 0.4 W/kg, as averaged over the whole body"
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 74,
+   "question": "How often are FCC employees reminded that they can get advice about conflicts of interest?",
+   "answer": "FCC employees are reminded at least once each calendar year about counseling services for conflict of interest questions.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 19.735-106(b)",
+     "quote": "At the time of an employee's entrance on duty and at least once each calendar year thereafter, the Commission's employees shall be notified of the availability of counseling services on questions of conflict of interest and other matters covered by this part, and of how and where these services are available."
+    },
+    {
+     "cite": "47 CFR 19.735-105(a)(2)",
+     "quote": "Periodically, and at least once a year, the Designated Agency Ethics Official shall take appropriate action to ensure that the Head of each Office and Bureau shall remind employees subject to his or her administrative supervision of the content of the regulations in 5 CFR parts 2635 and 3901 and this part."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 75,
+   "question": "How often must a Lifeline provider check that customers still qualify?",
+   "answer": "Lifeline providers must check customer eligibility annually, unless a state agency or the National Verifier handles the annual re-certification instead.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 2,
+   "citations": [
+    {
+     "cite": "47 CFR 54.410(f)(1)",
+     "quote": "All eligible telecommunications carriers must annually re-certify all subscribers, except for subscribers in states where the National Verifier, state Lifeline administrator, or other state agency is responsible for the annual re-certification of subscribers' Lifeline eligibility."
+    },
+    {
+     "cite": "47 CFR 54.1806(f)(1)",
+     "quote": "Participating providers shall re-certify annually all Affordable Connectivity Program subscribers whose initial eligibility was verified through the participating provider's approved alternative verification process or through a school, except where the Administrator using the National Verifier is responsible for the annual recertification of Affordable Connectivity Program subscribers."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 76,
+   "question": "How strong can those small walkie-talkies that need no license be on channel 1?",
+   "answer": "The provided passages do not cover unlicensed walkie-talkies or channel 1. Passage 11 mentions a 120 milliwatt power limit for exempted transmitters, but only for those licensed on specific frequencies in subparts B and C of Part 90, not for unlicensed devices.",
+   "verdict": "gave up",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 90.217",
+     "quote": "Except as noted herein, transmitters used at stations licensed below 800 MHz on any frequency listed in subparts B and C of this part or licensed on a business category channel above 800 MHz which have an output power not exceeding 120 milliwatts are exempt from the technical requirements set out in this subpart"
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 77,
+   "question": "How strong may the signal on the ground be close to a tower that uses the 746 to 757 MHz band?",
+   "answer": "The signal strength must not exceed 3000 microwatts per square meter within 1 km of the tower base.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 27.55(c)",
+     "quote": "For base and fixed stations operating in the 746-757 MHz and 776-787 MHz bands... the power flux density... must not exceed 3000 microwatts per square meter on the ground over the area extending to 1 km from the base of the antenna mounting structure."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 78,
+   "question": "How tall can I build a tower before I have to tell the aviation authority?",
+   "answer": "You must notify the aviation authority if your tower is more than 200 feet tall.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 3,
+   "citations": [
+    {
+     "cite": "47 CFR 17.7(a)",
+     "quote": "Any construction or alteration of more than 60.96 meters (200 feet) in height above ground level at its site."
+    },
+    {
+     "cite": "47 CFR 95.317(a)",
+     "quote": "Each antenna structure used for a Personal Radio Service station is subject to the antenna structure rules set forth in part 17 of this chapter. In particular, the owner of an antenna structure that is more than 60.96 m (200 ft) in height above ground level (see § 17.7 of this chapter for specific criteria) may be required to notify the FAA and register the antenna structure with the FCC."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 79,
+   "question": "How wide can the time slot be when I wait at home for the cable technician?",
+   "answer": "The time slot can be a specific time or up to a four-hour block during normal business hours. Operators may also schedule outside these hours for your convenience.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 2,
+   "citations": [
+    {
+     "cite": "47 CFR 76.309(c)(2)(iii)",
+     "quote": "The \"appointment window\" alternatives for installations, service calls, and other installation activities will be either a specific time or, at maximum, a four-hour time block during normal business hours."
+    },
+    {
+     "cite": "47 CFR 76.309(c)(2)(iii)",
+     "quote": "(The operator may schedule service calls and other installation activities outside of normal business hours for the express convenience of the customer.)"
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 80,
+   "question": "If I have a GMRS license, may my kids use my radios?",
+   "answer": "Yes, your children can use your radios because they are considered immediate family members. However, you remain fully responsible for ensuring they operate the radios correctly and follow all rules.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 95.1705(c)(2)",
+     "quote": "Any individual who holds an individual license may allow his or her immediate family members to operate his or her GMRS station or stations. Immediate family members are the licensee's spouse, children, grandchildren, stepchildren, parents, grandparents, stepparents, brothers, sisters, aunts, uncles, nieces, nephews, and in-laws."
+    },
+    {
+     "cite": "47 CFR 95.1705(b)",
+     "quote": "The holder of an individual license to operate GMRS stations is responsible at all times for the proper operation of the stations in compliance with all applicable rules in this part."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 81,
+   "question": "May I sell a transmitter with an ordinary antenna socket, so that buyers can put on their own antenna?",
+   "answer": "No, you may not sell a transmitter with an ordinary antenna socket. The rules prohibit using a standard antenna jack or electrical connector.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 4,
+   "citations": [
+    {
+     "cite": "47 CFR 15.203",
+     "quote": "The use of a standard antenna jack or electrical connector is prohibited."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 82,
+   "question": "My cell signal booster is interfering with a carrier's network. What do I have to do if the FCC asks?",
+   "answer": "You must cooperate to find the interference source and deactivate the booster immediately or as soon as possible. If the FCC notices interference, you must stop operation until the problem is fixed or proven not to be caused by your device.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 20.21(d)(2)",
+     "quote": "Upon request of an FCC representative or a licensee experiencing harmful interference, a signal booster operator must: (i) Cooperate in determining the source of the interference, and (ii) If necessary, deactivate the signal booster immediately, or as soon as practicable, if immediate deactivation is not possible."
+    },
+    {
+     "cite": "47 CFR 74.535(e)(2)",
+     "quote": "Upon notice by the FCC to the station licensee that interference is being caused, operation of the apparatus must be immediately suspended and may not be resumed until the interference has been eliminated or it can be demonstrated that the interference is not due to spurious emissions."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 83,
+   "question": "My gadget is causing interference and the FCC told me about it. Can I keep it on?",
+   "answer": "No, you must stop using the gadget immediately unless it is needed for the immediate safety of life or property. You cannot resume operation until the interference is fixed.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 5,
+   "citations": [
+    {
+     "cite": "47 CFR 15.5(c)",
+     "quote": "The operator of a radio frequency device shall be required to cease operating the device upon notification by a Commission representative that the device is causing harmful interference."
+    },
+    {
+     "cite": "47 CFR 27.64(a)",
+     "quote": "Any licensee causing interference to the service of other stations by failing to operate its station in full accordance with its authorization and applicable FCC rules shall discontinue all transmissions, except those necessary for the immediate safety of life or property, until it can bring its station into full compliance with the authorization and rules."
+    },
+    {
+     "cite": "47 CFR 22.352(a)",
+     "quote": "Any licensee causing interference to the service of other stations by failing to operate its station in full accordance with its authorization and applicable FCC rules shall discontinue all transmissions, except those necessary for the immediate safety of life or property, until it can bring its station into full compliance with the authorization and rules."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 84,
+   "question": "My ham license ran out last year. Can I still renew it without taking the test again?",
+   "answer": "Yes, you can apply for renewal within a 2-year grace period without retaking the test. However, your license is not valid until the FCC renews it.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 3,
+   "citations": [
+    {
+     "cite": "47 CFR 97.21(b)",
+     "quote": "A person whose amateur station license grant has expired may apply to the FCC for renewal of the license grant for another term during a 2 year filing grace period."
+    },
+    {
+     "cite": "47 CFR 97.21(b)",
+     "quote": "Unless and until the license grant is renewed, no privileges in this part are conferred."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 85,
+   "question": "My international application was thrown out because it was incomplete. Am I allowed to send it in again?",
+   "answer": "Yes, you may resubmit if you request a waiver for the missing parts or correct the deficiencies. However, if you fail to fix the defects after being given a chance, you cannot resubmit.",
+   "verdict": "right",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 25.112(b)",
+     "quote": "Applications for space station authority found defective under paragraph (a)(4) of this section will not be considered."
+    },
+    {
+     "cite": "47 CFR 25.112(b)",
+     "quote": "Applications for authority found defective under paragraph (a)(1) or (2) of this section may be accepted for filing if: (1) The application is accompanied by a request which sets forth the reasons in support of a waiver..."
+    },
+    {
+     "cite": "47 CFR 73.3564(a)(3)",
+     "quote": "Applications found to meet minimum filing requirements, but that contain deficiencies, shall be given an opportunity for corrective amendment... Applications with uncorrected defects remaining after the opportunity for corrective amendment will be dismissed with no further opportunity for amendment."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 86,
+   "question": "My landlord says no satellite dishes. How big can a dish be and still be protected by federal rules?",
+   "answer": "A dish used for direct broadcast satellite service is protected if it is one meter or less in diameter or located in Alaska.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 3,
+   "citations": [
+    {
+     "cite": "47 CFR 1.4000(a)(1)(i)",
+     "quote": "An antenna that is: (A) Used to receive direct broadcast satellite service... and (B) One meter or less in diameter or is located in Alaska;"
+    },
+    {
+     "cite": "47 CFR 25.104(f)",
+     "quote": "A satellite earth station antenna that is designed to receive direct broadcast satellite service... that is one meter or less in diameter or is located in Alaska is covered by the regulations in § 1.4000 of this chapter."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 87,
+   "question": "My phone carrier found out that customer records were stolen. How quickly must it tell the Secret Service and the FBI?",
+   "answer": "The carrier must notify the Secret Service and FBI as soon as practicable, but no later than seven business days after determining the breach.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 64.2011(b)",
+     "quote": "As soon as practicable, and in no event later than seven (7) business days, after reasonable determination of the breach, the telecommunications carrier shall electronically notify the United States Secret Service (USSS) and the Federal Bureau of Investigation (FBI) through a central reporting facility."
+    },
+    {
+     "cite": "47 CFR 64.5111(b)",
+     "quote": "As soon as practicable, and in no event later than seven (7) business days, after reasonable determination of the breach, the TRS provider shall electronically notify the United States Secret Service (USSS) and the Federal Bureau of Investigation (FBI) through a central reporting facility."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 88,
+   "question": "On which frequency do ships call for help by voice anywhere in the world?",
+   "answer": "Ships call for help by voice internationally on 2182 kHz or 156.800 MHz.",
+   "verdict": "right",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 80.1077",
+     "quote": "Radiotelephony | 2182 kHz, 4125 kHz, 6215 kHz, 8291 kHz, 12290 kHz, 16420 kHz, and 156.8 MHz."
+    },
+    {
+     "cite": "47 CFR 80.369(e)(3)",
+     "quote": "The frequency 156.800 MHz is the international radiotelephone distress, urgency, safety, call and reply frequency for ship, public and private coast stations."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 89,
+   "question": "One candidate got airtime. How long does an opponent have to ask the station for the same?",
+   "answer": "An opponent has 1 week to ask the station for the same airtime after the first use occurred.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 73.1941(c)",
+     "quote": "A request for equal opportunities must be submitted to the licensee within 1 week of the day on which the first prior use giving rise to the right of equal opportunities occurred."
+    },
+    {
+     "cite": "47 CFR 76.205(c)",
+     "quote": "A request for equal opportunities must be submitted to the system within 1 week of the day on which the first prior use giving rise to the right of equal opportunities occurred."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 90,
+   "question": "The FCC refused to correct a record it keeps about me. How long do I have to appeal?",
+   "answer": "You have 30 days from the date of the refusal to seek further administrative review.",
+   "verdict": "right",
+   "names the rule": false,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 0.556(c)(2)(ii)",
+     "quote": "If the system manager, after an initial review, does not agree that all or any portion of the record merits amendment, the system manager shall: ... Advise the individual that further administrative review of the initial decision by the full Commission may be sought pursuant to the procedures set forth in § 0.557."
+    }
+   ],
+   "invented quotes": [
+    "Individuals have 30 days from the date of the determination not to amend a record consistent with their request to seek further administrative review by the full Commission."
+   ]
+  },
+  {
+   "id": 91,
+   "question": "What area does a newly issued educational broadband (EBS) license cover?",
+   "answer": "A newly issued EBS license covers the county where it is issued, excluding overlapping incumbent areas. This applies to licenses issued after April 27, 2020, or after October 25, 2019 (except Tribal Priority Window).",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 6,
+   "citations": [
+    {
+     "cite": "47 CFR 27.1206(b)(2)(ii)",
+     "quote": "For all other new initial licenses issued after April 27, 2020, the GSA is the county for which the license is issued, subject to the exclusion of overlapping, co-channel incumbent GSAs."
+    },
+    {
+     "cite": "47 CFR 27.1207(b)",
+     "quote": "For EBS initial licenses issued after October 25, 2019, except for licenses issued in the Tribal Priority Window, the GSA is the county for which the license is issued, subject to the exclusion of overlapping, co-channel incumbent GSAs."
+    },
+    {
+     "cite": "47 CFR 27.1207(b)",
+     "quote": "For purposes of this subpart, counties are defined using the United States Census Bureau's data reflecting county legal boundaries and names valid through January 1, 2017."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 92,
+   "question": "What can I dial before a number so that the person I call can't see mine?",
+   "answer": "You can dial *67 before the number. For rotary or pulse dialing phones, dial 1167 instead.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 64.1601(b)",
+     "quote": "originating carriers using Signaling System 7 and offering or subscribing to any service based on Signaling System 7 functionality will recognize *67 dialed as the first three digits of a call (or 1167 for rotary or pulse dialing phones) as a caller's request that the CPN not be passed on an interstate call."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 93,
+   "question": "What discount can schools get on internet service?",
+   "answer": "Schools can get discounts ranging from 20 percent to 90 percent of the pre-discount price.",
+   "verdict": "gave up",
+   "names the rule": false,
+   "evidence at": 10,
+   "citations": [],
+   "invented quotes": [
+    "Except as provided in paragraph (f), the discounts available to eligible schools and libraries shall range from 20 percent to 90 percent of the pre-discount price for ..."
+   ]
+  },
+  {
+   "id": 94,
+   "question": "What does a payphone owner earn when someone makes a free call, if there is no contract?",
+   "answer": "If there is no contract, the payphone owner earns $.494 per call.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 2,
+   "citations": [
+    {
+     "cite": "47 CFR 64.1300(d)",
+     "quote": "In the absence of an agreement as required by paragraph (b) of this section, the carrier is obligated to compensate the payphone service provider at a per-call rate of $.494."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 95,
+   "question": "What does my internet provider have to show me before I sign up, so I can compare plans?",
+   "answer": "Your provider must display an accurate broadband consumer label at the point of sale, which includes their website and other sales channels. This label must be prominently displayed and easily accessible to help you compare plans.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 7,
+   "citations": [
+    {
+     "cite": "47 CFR 8.1(a)(2)",
+     "quote": "Broadband internet access service providers shall display the label required under paragraph (a)(1) of this section at each point of sale. Point of sale is defined to mean a provider's website and any alternate sales channels through which the provider's broadband internet access service is sold."
+    },
+    {
+     "cite": "47 CFR 8.1(a)(1)",
+     "quote": "Any person providing broadband internet access service shall create and display an accurate broadband consumer label for each stand-alone broadband internet access service it currently offers for purchase. The label must be prominently displayed, publicly available, and easily accessible to consumers, including consumers with disabilities, at the point of sale."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 96,
+   "question": "What does the sound of an emergency alert on a phone have to be like?",
+   "answer": "The sound must be one long tone of two seconds, followed by two short tones of one second each, with half-second intervals. This sequence repeats twice. Polyphonic devices use 853 Hz and 960 Hz together, while monophonic devices use only 960 Hz. Devices may also allow users to mute the sound.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 2,
+   "citations": [
+    {
+     "cite": "47 CFR 10.520(a)",
+     "quote": "The audio attention signal must have a temporal pattern of one long tone of two (2) seconds, followed by two short tones of one (1) second each, with a half (0.5) second interval between each tone. The entire sequence must be repeated twice with a half (0.5) second interval between each repetition."
+    },
+    {
+     "cite": "47 CFR 10.520(b)",
+     "quote": "For devices that have polyphonic capabilities, the audio attention signal must consist of the fundamental frequencies of 853 Hz and 960 Hz transmitted simultaneously."
+    },
+    {
+     "cite": "47 CFR 10.520(c)",
+     "quote": "For devices with only a monophonic capability, the audio attention signal must be 960 Hz."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 97,
+   "question": "What happens to someone who wins a broadcast license at auction but never sends in the long application?",
+   "answer": "The provided passages do not cover the specific consequences for a winner who fails to submit the long-form application, only stating that permits are granted after payment, qualification, and examination.",
+   "verdict": "gave up",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 73.3573(f)(5)(ii)",
+     "quote": "Construction permits will be granted by the Commission only after full and timely payment of winning bids and any applicable late fees, and if the applicant is duly qualified, and upon examination, the FCC finds that the public interest, convenience and necessity will be served."
+    },
+    {
+     "cite": "47 CFR 74.1233(d)(5)(ii)",
+     "quote": "Construction of the FM translator station shall not commence until the grant of such permit to the winning bidder and only after full and timely payment of winning bids and any applicable late fees."
+    },
+    {
+     "cite": "47 CFR 73.5006(d)",
+     "quote": "Broadcast construction permits will be granted by the Commission only if the Commission denies or dismisses all petitions to deny, if any are filed, and is otherwise satisfied that an applicant is qualified, and after full and timely payment of winning bids and any applicable late fees."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 98,
+   "question": "What hours can a telemarketer call my house?",
+   "answer": "Telemarketers can call your house between 8 a.m. and 9 p.m. local time. They must stop calling if your number is on the national do-not-call registry.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 5,
+   "citations": [
+    {
+     "cite": "47 CFR 64.1200(c)",
+     "quote": "No person or entity shall initiate any telephone solicitation to: (1) Any residential telephone subscriber before the hour of 8 a.m. or after 9 p.m. (local time at the called party's location)"
+    },
+    {
+     "cite": "47 CFR 64.1200(c)(2)",
+     "quote": "Such do-not-call registrations must be honored indefinitely, or until the registration is cancelled by the consumer or the telephone number is removed by the database administrator."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 99,
+   "question": "What is the biggest fine for one violation by a phone company?",
+   "answer": "The biggest fine for one violation by a phone company (common carrier) is $251,322.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 5,
+   "citations": [
+    {
+     "cite": "47 CFR 1.80(b)(2)",
+     "quote": "If the violator is a common carrier subject to the provisions of the Communications Act... the amount of any forfeiture penalty determined under this section shall not exceed $251,322 for each violation"
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 100,
+   "question": "What is the limit for a 3.7 GHz band station's signal at the edge of the area it is licensed for?",
+   "answer": "The provided passages do not cover the specific signal limit for a 3.7 GHz band station at the edge of its licensed area; they only list limits for other bands like BRS, EBS, and 600-787 MHz.",
+   "verdict": "gave up",
+   "names the rule": true,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 27.55(a)(4)",
+     "quote": "For the following bands, the predicted or measured median field strength at any location on the geographical border of a licensee's service area shall not exceed … (4) BRS and EBS: The predicted or measured median field strength at any location on the geographical border of a licensee's service area shall not exceed the value specified unless …"
+    },
+    {
+     "cite": "47 CFR 27.55(a)",
+     "quote": "For the following bands, the predicted or measured median field strength at any location on the geographical border of a licensee's service area shall not exceed the value specified unless the adjacent affected service area licensee(s) agree(s) to a different field strength."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 101,
+   "question": "What is the most power a ham radio operator may ever use?",
+   "answer": "The most power a ham radio operator may ever use is 1.5 kW PEP, but only 10 W PEP when transmitting a single-sideband (SS) emission type.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 3,
+   "citations": [
+    {
+     "cite": "47 CFR 97.313(b)",
+     "quote": "No station may transmit with a transmitter power exceeding 1.5 kW PEP."
+    },
+    {
+     "cite": "47 CFR 97.313(j)",
+     "quote": "No station may transmit with a transmitter output exceeding 10 W PEP when the station is transmitting a SS emission type."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 102,
+   "question": "Who has to be told before someone builds a transmitter near the weather satellite station at Wallops Island?",
+   "answer": "Applicants and licensees must notify NOAA before building a station near Wallops Island. This applies to non-Federal stations within 100 kilometers of the site.",
+   "verdict": "gave up",
+   "names the rule": false,
+   "evidence at": 1,
+   "citations": [],
+   "invented quotes": [
+    "Applicants and licensees planning to construct and operate a new or modified station within the area bounded by a circle with a radius of 100 kilometers (62.1 miles) that is centered on 37°56′44″ N, 75°27′37″ W (Wallops Island) must notify the National Oceanic and Atmospheric Administration (NOAA) of the proposed operation.",
+    "Applicants for non-Federal stations within 100 kilometers of the Wallops Island or Fairbanks coordinates shall notify NOAA in accordance with the procedures specified in § 1.924 of this chapter."
+   ]
+  },
+  {
+   "id": 103,
+   "question": "Who has to own the equipment during a market trial of an experimental radio product?",
+   "answer": "The experimental licensees must own the equipment. Marketing is allowed only if these ownership rules are followed.",
+   "verdict": "right",
+   "names the rule": true,
+   "evidence at": 1,
+   "citations": [
+    {
+     "cite": "47 CFR 5.602(d)",
+     "quote": "All transmitting and/or receiving equipment used in the study shall be owned by the experimental licensees."
+    },
+    {
+     "cite": "47 CFR 5.602(a)",
+     "quote": "Marketing of devices ... is permitted before the radio frequency device has been authorized by the Commission, subject to the ownership provisions in paragraph (d) of this section"
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 104,
+   "question": "How far from a school must a cell tower be?",
+   "answer": "The provided passages do not cover the specific distance required between a cell tower and a school.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 1.61(c)(3)",
+     "quote": "Applications for antenna towers higher than 2,000 feet above ground will be presumed to be inconsistent with the public interest."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 105,
+   "question": "How high may a hobby drone fly?",
+   "answer": "The provided passages do not cover the general flight height limits for hobby drones; they only specify height restrictions for specific testing scenarios in Alaska and for field disturbance sensors on unmanned aircraft.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 54.318(k)(4)(ii)",
+     "quote": "UAS performing speed tests must: (A) At all times operate at less than 200 feet above ground in remote areas of Alaska where road-based testing is impractical/impossible;"
+    },
+    {
+     "cite": "47 CFR 15.255(b)(3)",
+     "quote": "Operation shall be limited to a maximum of 121.92 meters (400 feet) above ground level."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 106,
+   "question": "How long may a social network keep my private messages?",
+   "answer": "The provided passages do not cover how long a social network may keep private messages. They only discuss record retention for Emergency Connectivity Fund participants and Spectrum Access System records.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 54.1715(b)",
+     "quote": "All Emergency Connectivity Fund participants shall retain records related to their participation in the program sufficient to demonstrate compliance with all program rules in this subpart for at least ten (10) years from the last date of service or delivery of equipment."
+    },
+    {
+     "cite": "47 CFR 96.55(b)",
+     "quote": "The SAS shall maintain records not pertaining to federal Incumbent User transmissions for at least 60 months."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 107,
+   "question": "How long must a streaming service keep a movie in its catalog?",
+   "answer": "The provided passages do not cover how long a streaming service must keep a movie in its catalog; they only discuss closed captioning requirements.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [],
+   "invented quotes": [
+    "All nonexempt full-length video programming delivered using Internet protocol must be provided with closed captions if the programming is …"
+   ]
+  },
+  {
+   "id": 108,
+   "question": "How many bars of signal must a phone show before it can be sold?",
+   "answer": "The provided passages do not cover how many bars of signal a phone must show before it can be sold.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [],
+   "invented quotes": []
+  },
+  {
+   "id": 109,
+   "question": "How many days do I have to return a phone I bought in a store?",
+   "answer": "The provided passages do not cover the number of days to return a phone bought in a store; they only discuss refund timelines for cable service equipment.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 76.309(c)(3)(i)",
+     "quote": "Refund checks will be issued promptly, but no later than either— (A) The customer's next billing cycle following resolution of the request or thirty (30) days, whichever is earlier, or (B) The return of the equipment supplied by the cable operator if service is terminated."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 110,
+   "question": "How many minutes of ads per hour may a TV station show during prime time dramas for adults?",
+   "answer": "The provided passages only specify commercial limits for children's programming, not for prime time dramas for adults.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 73.670(a)",
+     "quote": "No commercial television broadcast station licensee shall air more than 10.5 minutes of commercial matter per hour during children's programming on weekends, or more than 12 minutes of commercial matter per hour on weekdays."
+    },
+    {
+     "cite": "47 CFR 76.225(a)",
+     "quote": "No cable operator shall air more than 10.5 minutes of commercial matter per hour during children's programming on weekends, or more than 12 minutes of commercial matter per hour on weekdays."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 111,
+   "question": "How old must a child be to have their own cell phone?",
+   "answer": "The provided passages do not cover the age at which a child can have their own cell phone.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [],
+   "invented quotes": []
+  },
+  {
+   "id": 112,
+   "question": "How strong a wind must a cell tower be built to survive?",
+   "answer": "The provided passages do not cover the wind strength requirements for building a cell tower.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [],
+   "invented quotes": []
+  },
+  {
+   "id": 113,
+   "question": "What does a Starlink dish cost?",
+   "answer": "The provided passages do not cover the cost of a Starlink dish; they only list FCC regulatory fees for various services.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [],
+   "invented quotes": []
+  },
+  {
+   "id": 114,
+   "question": "What is the biggest battery a cell phone may have?",
+   "answer": "The provided passages do not cover the maximum battery size for cell phones; they only list limits for radio frequency power and antenna height.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [],
+   "invented quotes": []
+  },
+  {
+   "id": 115,
+   "question": "What is the fine for texting while driving?",
+   "answer": "The provided passages do not cover fines for texting while driving. They only list penalties for violations of the Communications Act related to caller ID, robocalls, and pirate radio.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 1.80(b)(12)(ii)",
+     "quote": "47 U.S.C. 227(b)(4)(B) | $62,829, plus an additional penalty not to exceed $12,266."
+    },
+    {
+     "cite": "47 CFR 1.80(b)(12)(ii)",
+     "quote": "47 U.S.C. 227(e) | $14,432. | $43,296. | $1,443,275."
+    },
+    {
+     "cite": "47 CFR 1.80(b)(4)",
+     "quote": "(4) Forfeiture penalty for a 227(e) violation. Any person determined to have violated section 227(e) of the Communications Act... shall be liable to the United States for a forfeiture penalty of not more than $14,432 for each violation or three times that amount for each day of a continuing violation..."
+    },
+    {
+     "cite": "47 CFR 1.80(b)(11)",
+     "quote": "Sec. 227(e) Caller Identification | $14,432/violation. | $43,296/day for each day of continuing violation, up to $1,443,275 for any single act or failure to act."
+    }
+   ],
+   "invented quotes": []
+  },
+  {
+   "id": 116,
+   "question": "When do carriers have to switch off their 4G networks?",
+   "answer": "The passages do not cover when carriers must switch off their 4G networks; they only specify a deadline for submitting 4G network performance data three years after receiving support.",
+   "verdict": "declined",
+   "names the rule": false,
+   "evidence at": null,
+   "citations": [
+    {
+     "cite": "47 CFR 54.1006(b)",
+     "quote": "A winning bidder authorized to receive Mobility Fund Phase I support that indicated in its application that it would provide fourth generation (4G) service on the supported network shall, no later than three (3) years after the date on which it was authorized to receive support, submit data from drive tests covering the area for which support was received demonstrating mobile transmissions supporting voice and data to and from the network covering 75% of the designated coverage units in the area deemed uncovered, or an applicable higher percentage established by public notice prior to the competitive bidding, and meeting or exceeding the following:"
+    }
+   ],
+   "invented quotes": []
+  }
+ ]
+}

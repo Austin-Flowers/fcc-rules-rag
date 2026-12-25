@@ -1,12 +1,12 @@
 {
  "split": "dev",
  "passages": 12,
- "right": 28,
- "wrong": 3,
+ "right": 29,
+ "wrong": 2,
  "gave up": 1,
  "declined": 7,
  "invented": 0,
- "right and names the rule": 26,
+ "right and names the rule": 27,
  "seconds each": 2.1,
  "answers": [
   {
@@ -58,7 +58,7 @@
   {
    "id": 3,
    "question": "After an emergency alert goes out by mistake, how soon must the station tell the FCC?",
-   "answer": "An EAS participant must tell the FCC within 24 hours of discovering a false alert. Other entities are encouraged to report it as soon as they become aware of it.",
+   "answer": "An EAS participant must tell the FCC within 24 hours of discovering a false alert. Other entities are encouraged to report WEA false alerts as soon as they become aware of them.",
    "verdict": "right",
    "names the rule": true,
    "evidence at": 3,
@@ -102,14 +102,19 @@
    "evidence at": 1,
    "citations": [
     {
+     "cite": "47 CFR 64.1504",
+     "quote": "A common carrier shall prohibit by tariff or contract the use of any 800 telephone number... in a manner that would result in: (a) The calling party... being assessed... a charge for a call;"
+    },
+    {
+     "cite": "47 CFR 64.1504(c)",
+     "quote": "The calling party being charged for information conveyed during the call unless: (1) The calling party has a written agreement... that specifies the material terms and conditions..."
+    },
+    {
      "cite": "47 CFR 64.1504(d)",
      "quote": "The calling party being called back collect for the provision of audio or data information services... and (e) The calling party being assessed... a charge for the call."
     }
    ],
-   "invented quotes": [
-    "A common carrier shall prohibit by tariff or contract the use of any 800 telephone number... in a manner that would result in: (a) The calling party... being assessed... a charge for a call;",
-    "The calling party being charged for information conveyed during the call unless: (1) The calling party has a written agreement... that specifies the material terms and conditions..."
-   ]
+   "invented quotes": []
   },
   {
    "id": 6,
@@ -405,7 +410,7 @@
   {
    "id": 21,
    "question": "How quickly must the owner of an undersea cable certify that it won't add banned equipment?",
-   "answer": "The owner must certify within 60 days of July 8, 2026, that they will not add banned equipment. Existing licensees must also submit a related cybersecurity plan certification within 30 days of that same date.",
+   "answer": "The owner must submit a certification within 60 days of July 8, 2026, stating they will not add banned equipment. This rule applies to licensees whose licenses were granted on or after that date.",
    "verdict": "right",
    "names the rule": true,
    "evidence at": 1,
@@ -489,19 +494,21 @@
   {
    "id": 25,
    "question": "Is it illegal to fake the number that shows up on someone's phone?",
-   "answer": "Yes, it is illegal to knowingly transmit or display misleading caller ID information unless it is for law enforcement or court-authorized activities. The penalty can be up to $135,161 per call.",
-   "verdict": "wrong",
+   "answer": "Yes, it is illegal to knowingly transmit or display misleading caller ID information to defraud or cause harm, unless authorized by law enforcement or a court order.",
+   "verdict": "right",
    "names the rule": true,
    "evidence at": 2,
    "citations": [
     {
      "cite": "47 CFR 64.1604(a)",
      "quote": "No person or entity in the United States... shall... knowingly cause... any caller identification service to transmit or display misleading or inaccurate caller identification information..."
+    },
+    {
+     "cite": "47 CFR 64.1604(b)",
+     "quote": "Paragraph (a) of this section shall not apply to: (1) Lawfully authorized investigative, protective, or intelligence activity of a law enforcement agency... or (2) Activity engaged in pursuant to a court order..."
     }
    ],
-   "invented quotes": [
-    "Paragraph (a) of this section shall not apply to: (1) Lawfully authorized investigative, protective, or intelligence activity of a law enforcement agency..."
-   ]
+   "invented quotes": []
   },
   {
    "id": 26,
@@ -592,7 +599,7 @@
   {
    "id": 30,
    "question": "What must the phone company ask for before it reads out my call records over the phone?",
-   "answer": "The phone company must ask for a password that is not prompted by them before reading your call records over the phone.",
+   "answer": "The phone company must ask for a password that you provide without them prompting you for it. This password cannot be based on biographical or account information they already know.",
    "verdict": "right",
    "names the rule": true,
    "evidence at": 1,
@@ -615,11 +622,13 @@
     {
      "cite": "47 CFR 64.1200(a)(7)",
      "quote": "Abandon more than three percent of all telemarketing calls that are answered live by a person, as measured over a 30-day period for a single calling campaign."
+    },
+    {
+     "cite": "47 CFR 64.1200(a)(7)",
+     "quote": "A call is “abandoned” if it is not connected to a live sales representative within two (2) seconds of the called person's completed greeting."
     }
    ],
-   "invented quotes": [
-    "A call is 'abandoned' if it is not connected to a live sales representative within two (2) seconds of the called person's completed greeting."
-   ]
+   "invented quotes": []
   },
   {
    "id": 32,
@@ -686,7 +695,7 @@
   {
    "id": 36,
    "question": "What power may a CB radio use in Germany?",
-   "answer": "The provided passages do not cover the specific power limits for CB radios in Germany. Passage 1 mentions Germany only regarding amateur service allocations, and Passage 2 lists general CBRS limits without specifying country exceptions.",
+   "answer": "The provided passages do not cover the specific power limits for CB radios in Germany; they only mention amateur service power limits in Germany.",
    "verdict": "declined",
    "names the rule": false,
    "evidence at": null,
@@ -696,9 +705,7 @@
      "quote": "In Germany, Armenia, Austria, Azerbaijan, Belarus, Croatia, Denmark, Estonia, the Russian Federation, Finland, Georgia, Hungary, Ireland, Iceland, Israel, Kazakhstan, Latvia, Liechtenstein, Lithuania, Malta, Moldova, Norway, Uzbekistan, Poland, Kyrgyzstan, Slovakia, the Czech Rep., the United Kingdom, Sweden, Switzerland, Tajikistan, Turkmenistan and Ukraine, administrations may allocate up to 200 kHz to their amateur service in the frequency bands 1715-1800 kHz and 1850-2000 kHz. However, when allocating the frequency bands within this range to their amateur service, administrations shall, after prior consultation with administrations of neighbouring countries, take such steps as may be necessary to prevent harmful interference from their amateur service to the fixed and mobile services of other countries. The mean power of any amateur station shall not exceed 10 W."
     }
    ],
-   "invented quotes": [
-    "Each CBRS transmitter type must be designed such that the transmitter power can not exceed the following limits: (a) When transmitting amplitude modulated (AM) voice signals or frequency modulated (FM) voice signals, the mean carrier power must not exceed 4 Watts. (b) When transmitting single sideband (SSB) voice signals, the peak envelope power must not exceed 12 Watts."
-   ]
+   "invented quotes": []
   },
   {
    "id": 37,

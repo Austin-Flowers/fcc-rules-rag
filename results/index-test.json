@@ -1,0 +1,8 @@
+{
+ "questions": 77,
+ "same of 40": 0.998,
+ "milliseconds": {
+  "exact": 43.1,
+  "hnsw": 2.5
+ }
+}

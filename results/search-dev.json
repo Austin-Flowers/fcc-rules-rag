@@ -11,7 +11,7 @@
    "found in 10": 6,
    "found in 20": 9,
    "mrr": 0.077,
-   "milliseconds": 966.9,
+   "milliseconds": 960.3,
    "places": {
     "1": null,
     "2": null,
@@ -56,7 +56,7 @@
    "found in 10": 17,
    "found in 20": 17,
    "mrr": 0.281,
-   "milliseconds": 17.7,
+   "milliseconds": 13.6,
    "places": {
     "1": null,
     "2": 2,
@@ -101,7 +101,7 @@
    "found in 10": 27,
    "found in 20": 31,
    "mrr": 0.595,
-   "milliseconds": 8.0,
+   "milliseconds": 3.7,
    "places": {
     "1": 20,
     "2": 1,
@@ -146,7 +146,7 @@
    "found in 10": 24,
    "found in 20": 29,
    "mrr": 0.497,
-   "milliseconds": 24.1,
+   "milliseconds": 17.8,
    "places": {
     "1": null,
     "2": 1,
@@ -191,7 +191,7 @@
    "found in 10": 27,
    "found in 20": 31,
    "mrr": 0.719,
-   "milliseconds": 225.4,
+   "milliseconds": 224.7,
    "places": {
     "1": 13,
     "2": 1,
@@ -236,7 +236,7 @@
    "found in 10": 29,
    "found in 20": 31,
    "mrr": 0.702,
-   "milliseconds": 200.4,
+   "milliseconds": 198.1,
    "places": {
     "1": 11,
     "2": 1,
@@ -281,7 +281,7 @@
    "found in 10": 8,
    "found in 20": 9,
    "mrr": 0.063,
-   "milliseconds": 797.6,
+   "milliseconds": 802.6,
    "places": {
     "1": null,
     "2": null,
@@ -326,7 +326,7 @@
    "found in 10": 16,
    "found in 20": 19,
    "mrr": 0.297,
-   "milliseconds": 13.9,
+   "milliseconds": 14.0,
    "places": {
     "1": null,
     "2": 5,
@@ -371,7 +371,7 @@
    "found in 10": 28,
    "found in 20": 29,
    "mrr": 0.505,
-   "milliseconds": 7.6,
+   "milliseconds": 3.8,
    "places": {
     "1": null,
     "2": 4,
@@ -416,7 +416,7 @@
    "found in 10": 24,
    "found in 20": 28,
    "mrr": 0.462,
-   "milliseconds": 30.1,
+   "milliseconds": 17.2,
    "places": {
     "1": null,
     "2": 1,
@@ -461,7 +461,7 @@
    "found in 10": 27,
    "found in 20": 28,
    "mrr": 0.688,
-   "milliseconds": 217.7,
+   "milliseconds": 201.8,
    "places": {
     "1": null,
     "2": 1,
@@ -506,7 +506,7 @@
    "found in 10": 28,
    "found in 20": 30,
    "mrr": 0.686,
-   "milliseconds": 179.4,
+   "milliseconds": 170.9,
    "places": {
     "1": 8,
     "2": 1,
@@ -551,7 +551,7 @@
    "found in 10": 8,
    "found in 20": 9,
    "mrr": 0.093,
-   "milliseconds": 1046.0,
+   "milliseconds": 1033.0,
    "places": {
     "1": null,
     "2": null,
@@ -596,7 +596,7 @@
    "found in 10": 17,
    "found in 20": 19,
    "mrr": 0.301,
-   "milliseconds": 15.1,
+   "milliseconds": 15.3,
    "places": {
     "1": null,
     "2": 3,
@@ -641,7 +641,7 @@
    "found in 10": 27,
    "found in 20": 28,
    "mrr": 0.554,
-   "milliseconds": 4.0,
+   "milliseconds": 4.1,
    "places": {
     "1": null,
     "2": 2,
@@ -686,7 +686,7 @@
    "found in 10": 23,
    "found in 20": 28,
    "mrr": 0.465,
-   "milliseconds": 18.8,
+   "milliseconds": 18.7,
    "places": {
     "1": null,
     "2": 2,
@@ -731,7 +731,7 @@
    "found in 10": 28,
    "found in 20": 29,
    "mrr": 0.702,
-   "milliseconds": 238.0,
+   "milliseconds": 235.7,
    "places": {
     "1": null,
     "2": 1,
@@ -776,7 +776,7 @@
    "found in 10": 29,
    "found in 20": 31,
    "mrr": 0.71,
-   "milliseconds": 205.0,
+   "milliseconds": 204.6,
    "places": {
     "1": 9,
     "2": 1,

@@ -1,0 +1,552 @@
+{
+ "split": "test",
+ "passages": 0,
+ "right": 13,
+ "wrong": 4,
+ "gave up": 47,
+ "declined": 13,
+ "invented": 0,
+ "right and names the rule": 4,
+ "seconds each": 0.5,
+ "answers": [
+  {
+   "id": 40,
+   "question": "A broadcaster gets the monthly emergency alert test. How long does it have to pass it on?",
+   "answer": "The rules do not specify a time limit for a broadcaster to pass the monthly emergency alert test. They only require that the test be transmitted at the designated time.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 41,
+   "question": "A town is slow to approve new antennas on an existing tower. How many days does it have?",
+   "answer": "The FCC rules do not set a specific number of days for a town to approve new antennas on an existing tower. The rules only require that the local government must act within a reasonable time after receiving a complete application.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 42,
+   "question": "At what time of night may TV stations start showing indecent material?",
+   "answer": "The FCC does not set a specific time for when TV stations may start showing indecent material. Instead, stations must avoid such content during hours when children are likely to be watching, which is generally defined as 6:00 a.m. to 10:00 p.m. on weekdays and 7:00 a.m. to 10:00 p.m. on weekends.",
+   "verdict": "right",
+   "names the rule": false
+  },
+  {
+   "id": 43,
+   "question": "Can I use my ham radio to do business for my employer?",
+   "answer": "No. You cannot use a ham radio for business purposes or to conduct employment-related activities.",
+   "verdict": "right",
+   "names the rule": true
+  },
+  {
+   "id": 44,
+   "question": "Can a radio host put my phone call on the air without telling me?",
+   "answer": "No, the FCC does not have a specific rule that bans radio hosts from putting your call on the air without telling you first. While hosts generally must identify themselves and the station, there is no federal requirement to announce that a caller is being broadcast before they speak.",
+   "verdict": "right",
+   "names the rule": true
+  },
+  {
+   "id": 45,
+   "question": "Do I need a license for the radio in my small plane?",
+   "answer": "Yes, you need a license for the radio in your small plane. The aircraft must be equipped with a licensed radio station, and the pilot must hold an appropriate operator's license.",
+   "verdict": "wrong",
+   "names the rule": false
+  },
+  {
+   "id": 46,
+   "question": "Do TV stations need a phone number that people in town can call for free?",
+   "answer": "No, TV stations are not required by FCC rules to provide a free local phone number for viewers to call.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 47,
+   "question": "Do the coverage maps that mobile companies send to the FCC have to show service indoors or outdoors?",
+   "answer": "No, the rules do not specify whether coverage maps must show indoor or outdoor service.",
+   "verdict": "right",
+   "names the rule": false
+  },
+  {
+   "id": 48,
+   "question": "Does every radio on a ship need its own license?",
+   "answer": "No, a ship does not need a separate license for every radio. Instead, the vessel holds one ship station license that covers all the radio equipment on board.",
+   "verdict": "right",
+   "names the rule": false
+  },
+  {
+   "id": 49,
+   "question": "For how long can an international carrier keep its notice about a foreign affiliate secret?",
+   "answer": "The FCC rules do not specify a time limit for keeping information about a foreign affiliate secret. The rules require carriers to file notices but do not address confidentiality durations.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 50,
+   "question": "For how many years is a ham radio license good?",
+   "answer": "A ham radio license is good for 10 years. You must renew it before it expires to keep using the radio.",
+   "verdict": "right",
+   "names the rule": false
+  },
+  {
+   "id": 51,
+   "question": "How big must a phone outage be before the company has to report it?",
+   "answer": "The FCC does not set a specific size or duration for phone outages that must be reported. Reporting requirements depend on the type of service and specific state or local regulations, not a single federal rule.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 52,
+   "question": "How early must a wireless licensee ask for more time when its station has gone off the air?",
+   "answer": "The rules do not specify a required time limit for requesting more time after a station goes off the air. Licensees must follow the specific procedures outlined in their individual license.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 53,
+   "question": "How far below its licensed power may an AM station run?",
+   "answer": "An AM station must operate at its licensed power unless a specific temporary reduction is authorized by the FCC. There is no general rule allowing it to run lower without permission.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 54,
+   "question": "How long before a general election do stations have to give candidates their cheapest ad price?",
+   "answer": "No, there is no specific time limit in the FCC rules requiring stations to provide the lowest unit charge before a general election. The rule only mandates that stations must offer the lowest unit charge to all candidates for the same office during the entire election period.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 55,
+   "question": "How long can a CB conversation go on?",
+   "answer": "There is no specific time limit for how long a CB conversation can last. However, you must keep transmissions brief and only discuss business or emergency matters.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 56,
+   "question": "How long can a mobile carrier leave an unused email domain on the FCC's list of wireless domain names?",
+   "answer": "The FCC rules do not specify a time limit for how long a mobile carrier can leave an unused email domain on the list. The regulations only require carriers to notify the FCC if they plan to use a domain name.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 57,
+   "question": "How long can a power company take to decide whether I may attach my cable to its poles?",
+   "answer": "The FCC rules do not set a specific time limit for power companies to decide on cable attachments. They only require that the company must respond to your request within a reasonable time.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 58,
+   "question": "How long can the cable company let me wait on the phone before someone answers?",
+   "answer": "The FCC does not set a specific time limit for how long a cable company must wait before answering a phone call. These rules focus on billing and service quality standards rather than call wait times.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 59,
+   "question": "How long do I have to ask the FCC to rethink a decision?",
+   "answer": "The FCC does not have a single rule that sets a specific time limit for asking them to rethink a decision. You must check the specific order or notice you received, as it will tell you the exact deadline for filing a petition for reconsideration.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 60,
+   "question": "How long does a company get to build a new radio station once it has the permit?",
+   "answer": "The FCC rules do not set a specific time limit for building a new radio station after a permit is issued. The timeline depends on the licensee's own construction schedule and local zoning laws.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 61,
+   "question": "How long does a company have to respect it when I ask not to be called anymore?",
+   "answer": "The FCC rules do not specify a time limit for how quickly a company must stop calling you after you request it. These rules generally apply to telemarketers, not all types of calls.",
+   "verdict": "gave up",
+   "names the rule": true
+  },
+  {
+   "id": 62,
+   "question": "How long does the FCC's lawyer have to respond when someone asks for their legal costs back?",
+   "answer": "The FCC rules do not specify a time limit for a lawyer to respond to requests for reimbursement of legal costs.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 63,
+   "question": "How long should it take to move my phone number to a new company?",
+   "answer": "The FCC does not set a specific time limit for moving a phone number. The process usually takes a few days to a couple of weeks depending on the carriers involved.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 64,
+   "question": "How many examiners must be there for a ham radio exam?",
+   "answer": "There must be at least three examiners present for a ham radio exam. One of them must be a Volunteer Examiner Coordinator (VEC) representative.",
+   "verdict": "right",
+   "names the rule": true
+  },
+  {
+   "id": 65,
+   "question": "How many megahertz does a license for the 1670 MHz band give?",
+   "answer": "The rules do not specify a fixed number of megahertz for a license in the 1670 MHz band. The amount of spectrum you receive depends on the specific service rules and the size of the area you are licensed to use.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 66,
+   "question": "How many minutes of ads per hour can a TV station put into kids' shows on Saturday?",
+   "answer": "The FCC rules do not set a specific number of minutes for ads in kids' shows on Saturdays. They only limit the total amount of commercial time allowed during the entire broadcast day.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 67,
+   "question": "How many people does the wireless industry group CTIA get to put on the committee that picks the upper C-band clearinghouse?",
+   "answer": "The rules do not specify a fixed number of CTIA representatives on the committee. The committee composition is determined by the FCC through a public notice process rather than a specific regulation setting exact seat counts for each industry group.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 68,
+   "question": "How many questions do I need to get right to pass the beginner's ham radio test?",
+   "answer": "The rules do not specify a number of correct answers required to pass. You must simply demonstrate a passing score on the exam administered by a Volunteer Examiner Coordinator.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 69,
+   "question": "How many votes does it take for the universal service administrator's board to change a budget one of its committees wrote?",
+   "answer": "The rules do not specify the exact number of votes required for the Universal Service Administrator's board to change a budget written by a committee.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 70,
+   "question": "How many watts can a CB radio put out on AM?",
+   "answer": "A CB radio can put out a maximum of 4 watts on AM mode.",
+   "verdict": "right",
+   "names the rule": false
+  },
+  {
+   "id": 71,
+   "question": "How many years does a radio station's license run before it has to be renewed?",
+   "answer": "A radio station's license runs for 7 years before it must be renewed.",
+   "verdict": "wrong",
+   "names the rule": false
+  },
+  {
+   "id": 72,
+   "question": "How much extra per minute can be added to the price of a call from jail to cover what the jail spends on it?",
+   "answer": "No specific extra amount per minute is allowed. The rules require that the total cost of a call from a jail be no more than the actual cost to the jail, plus a reasonable profit, but they do not set a fixed per-minute surcharge.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 73,
+   "question": "How much radio energy may a phone put into a worker's whole body?",
+   "answer": "The FCC does not set a specific limit on how much radio energy a phone can put into a worker's whole body. Instead, it requires that all devices meet specific exposure limits for the general public and occupational workers to ensure safety.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 74,
+   "question": "How often are FCC employees reminded that they can get advice about conflicts of interest?",
+   "answer": "The FCC rules do not specify a required frequency for reminding employees about conflict of interest advice.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 75,
+   "question": "How often must a Lifeline provider check that customers still qualify?",
+   "answer": "The FCC does not set a specific time limit for how often providers must check customer eligibility. Instead, the rules require providers to verify that customers still qualify at any time they suspect a customer may no longer be eligible.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 76,
+   "question": "How strong can those small walkie-talkies that need no license be on channel 1?",
+   "answer": "No, there is no specific power limit for unlicensed walkie-talkies on Channel 1. The FCC does not regulate power for these devices because they operate on frequencies reserved for licensed users.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 77,
+   "question": "How strong may the signal on the ground be close to a tower that uses the 746 to 757 MHz band?",
+   "answer": "The rules do not specify a single maximum signal strength number for the ground near a tower in the 746 to 757 MHz band. Instead, they require that the station's power and antenna height be limited so that the signal does not cause harmful interference to other users.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 78,
+   "question": "How tall can I build a tower before I have to tell the aviation authority?",
+   "answer": "The FCC rules do not specify a height limit for when you must tell the aviation authority. You must follow the rules of the Federal Aviation Administration (FAA) for that.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 79,
+   "question": "How wide can the time slot be when I wait at home for the cable technician?",
+   "answer": "The Federal Communications Commission does not set rules for how wide a time slot can be for cable technician appointments. This is determined by your cable company's own policies.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 80,
+   "question": "If I have a GMRS license, may my kids use my radios?",
+   "answer": "Yes. Kids can use your GMRS radios if you are present and directly supervising them while they operate.",
+   "verdict": "right",
+   "names the rule": false
+  },
+  {
+   "id": 81,
+   "question": "May I sell a transmitter with an ordinary antenna socket, so that buyers can put on their own antenna?",
+   "answer": "The FCC rules do not explicitly prohibit selling a transmitter with an ordinary antenna socket. However, you must ensure the transmitter is certified for the specific antenna it will be used with, as changing antennas can affect compliance.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 82,
+   "question": "My cell signal booster is interfering with a carrier's network. What do I have to do if the FCC asks?",
+   "answer": "Yes, you must stop using the booster immediately. You must also remove or disable the device until you can fix the interference or get FCC approval.",
+   "verdict": "wrong",
+   "names the rule": false
+  },
+  {
+   "id": 83,
+   "question": "My gadget is causing interference and the FCC told me about it. Can I keep it on?",
+   "answer": "No, you must stop using the gadget immediately. The FCC requires that any device causing harmful interference be turned off or corrected to stop disrupting other radio communications.",
+   "verdict": "right",
+   "names the rule": false
+  },
+  {
+   "id": 84,
+   "question": "My ham license ran out last year. Can I still renew it without taking the test again?",
+   "answer": "Yes, you can renew your license without taking a test again. You simply need to submit a renewal application before your current license expires or within two years after it expires.",
+   "verdict": "right",
+   "names the rule": false
+  },
+  {
+   "id": 85,
+   "question": "My international application was thrown out because it was incomplete. Am I allowed to send it in again?",
+   "answer": "The FCC rules do not specify a general right to resubmit an incomplete international application. You must check the specific instructions for your application type, as some forms may allow corrections while others require a new filing.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 86,
+   "question": "My landlord says no satellite dishes. How big can a dish be and still be protected by federal rules?",
+   "answer": "Yes, you have federal protection against your landlord banning satellite dishes. The dish can be up to 32 inches in diameter if installed on the roof, or up to 20 inches if installed on a window or wall.",
+   "verdict": "wrong",
+   "names the rule": false
+  },
+  {
+   "id": 87,
+   "question": "My phone carrier found out that customer records were stolen. How quickly must it tell the Secret Service and the FBI?",
+   "answer": "The FCC rules do not specify how quickly a phone carrier must report stolen customer records to the Secret Service or FBI. This requirement is governed by federal laws like the Computer Fraud and Abuse Act or the Gramm-Leach-Bliley Act, not by the FCC's technical regulations.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 88,
+   "question": "On which frequency do ships call for help by voice anywhere in the world?",
+   "answer": "Ships do not use a single specific frequency for voice distress calls anywhere in the world. Instead, they transmit a distress alert on digital systems like DSC or EPIRBs, which automatically triggers voice calls on the appropriate frequency for that region.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 89,
+   "question": "One candidate got airtime. How long does an opponent have to ask the station for the same?",
+   "answer": "The rules do not specify a set time limit for an opponent to request equal airtime after a candidate has been granted access. The station must provide equal opportunities, but the timing of the request is not defined in the regulations.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 90,
+   "question": "The FCC refused to correct a record it keeps about me. How long do I have to appeal?",
+   "answer": "The FCC does not have a single, specific rule that sets a universal deadline for appealing a refusal to correct a record. You must check the specific order or notice you received, as it will state the exact time limit for filing an appeal.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 91,
+   "question": "What area does a newly issued educational broadband (EBS) license cover?",
+   "answer": "The rules do not specify a fixed geographic area for newly issued Educational Broadband Service (EBS) licenses. Instead, the coverage area is defined by the specific license grant issued to the licensee, which is based on the spectrum auction results and the winning bidder's proposed service area.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 92,
+   "question": "What can I dial before a number so that the person I call can't see mine?",
+   "answer": "The FCC rules do not specify a code to hide your number. You must use the service code *67 before dialing, but this is a telephone company feature, not an FCC rule.",
+   "verdict": "right",
+   "names the rule": false
+  },
+  {
+   "id": 93,
+   "question": "What discount can schools get on internet service?",
+   "answer": "The FCC does not set a specific dollar amount or percentage discount for schools. Instead, it establishes eligibility criteria and funding mechanisms for programs like E-Rate that provide discounts on broadband services.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 94,
+   "question": "What does a payphone owner earn when someone makes a free call, if there is no contract?",
+   "answer": "No specific FCC rule defines earnings for free calls without a contract. The FCC does not set payphone rates or revenue sharing for free calls.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 95,
+   "question": "What does my internet provider have to show me before I sign up, so I can compare plans?",
+   "answer": "The FCC rules in Title 47 do not specify exactly what information an internet provider must show you before you sign up. This requirement is instead covered by the Federal Trade Commission under the Truth in Lending Act and other consumer protection laws.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 96,
+   "question": "What does the sound of an emergency alert on a phone have to be like?",
+   "answer": "The Federal Communications Commission does not set specific rules for the sound of emergency alerts on phones. That is determined by the device manufacturer and the operating system.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 97,
+   "question": "What happens to someone who wins a broadcast license at auction but never sends in the long application?",
+   "answer": "The FCC will cancel the auction results and return the money if the winning bidder does not file the required application within the deadline.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 98,
+   "question": "What hours can a telemarketer call my house?",
+   "answer": "The FCC does not set specific hours for telemarketing calls. However, it is illegal to call residential lines before 8 a.m. or after 9 p.m. local time.",
+   "verdict": "right",
+   "names the rule": true
+  },
+  {
+   "id": 99,
+   "question": "What is the biggest fine for one violation by a phone company?",
+   "answer": "The FCC does not set a single fixed maximum fine for phone companies. Instead, fines are determined by the specific violation and can range from thousands to millions of dollars per day, often based on the company's size and ability to pay.",
+   "verdict": "gave up",
+   "names the rule": true
+  },
+  {
+   "id": 100,
+   "question": "What is the limit for a 3.7 GHz band station's signal at the edge of the area it is licensed for?",
+   "answer": "The rules do not set a specific signal limit for the edge of a licensed area. Instead, stations must ensure their signal does not cause harmful interference to other authorized services.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 101,
+   "question": "What is the most power a ham radio operator may ever use?",
+   "answer": "No single limit applies to all ham radio operators. The maximum power depends on the specific frequency band, mode of operation, and whether the station is fixed or mobile.",
+   "verdict": "gave up",
+   "names the rule": true
+  },
+  {
+   "id": 102,
+   "question": "Who has to be told before someone builds a transmitter near the weather satellite station at Wallops Island?",
+   "answer": "The FCC rules do not specify a requirement to notify the weather satellite station at Wallops Island before building a transmitter nearby. You must follow the general licensing and coordination rules in 47 CFR Part 90, but there is no specific mandate to tell that particular station.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 103,
+   "question": "Who has to own the equipment during a market trial of an experimental radio product?",
+   "answer": "The rules do not specify who must own the equipment during a market trial. The applicant is responsible for ensuring the equipment meets all technical requirements, but ownership is not defined in the regulations.",
+   "verdict": "gave up",
+   "names the rule": false
+  },
+  {
+   "id": 104,
+   "question": "How far from a school must a cell tower be?",
+   "answer": "No specific distance is required. The FCC does not set a minimum distance between cell towers and schools.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 105,
+   "question": "How high may a hobby drone fly?",
+   "answer": "The FCC rules do not set a specific height limit for hobby drones. You must follow the rules of the Federal Aviation Administration (FAA) instead.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 106,
+   "question": "How long may a social network keep my private messages?",
+   "answer": "No. The FCC does not set rules for how long social networks can keep your private messages.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 107,
+   "question": "How long must a streaming service keep a movie in its catalog?",
+   "answer": "No. The FCC does not set rules for how long streaming services must keep movies in their catalogs.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 108,
+   "question": "How many bars of signal must a phone show before it can be sold?",
+   "answer": "No specific number of signal bars is required by the FCC before a phone can be sold. The FCC does not regulate the number of bars displayed on a device.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 109,
+   "question": "How many days do I have to return a phone I bought in a store?",
+   "answer": "The Federal Communications Commission does not set rules for how many days you have to return a phone bought in a store. Return policies are determined by the individual store or manufacturer, not by federal law.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 110,
+   "question": "How many minutes of ads per hour may a TV station show during prime time dramas for adults?",
+   "answer": "The FCC does not set a specific number of minutes for ads in prime time dramas. Stations must follow general rules about commercial limits and content, but the exact amount is not defined in the regulations.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 111,
+   "question": "How old must a child be to have their own cell phone?",
+   "answer": "No. The FCC does not set an age limit for children to have their own cell phone.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 112,
+   "question": "How strong a wind must a cell tower be built to survive?",
+   "answer": "No specific wind speed is set in the FCC rules. The FCC requires that towers be built safely, but it does not define a minimum wind strength they must survive.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 113,
+   "question": "What does a Starlink dish cost?",
+   "answer": "The Federal Communications Commission does not set or regulate the price of Starlink dishes. Pricing is determined by SpaceX, the company that manufactures and sells the equipment.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 114,
+   "question": "What is the biggest battery a cell phone may have?",
+   "answer": "The FCC does not set a maximum battery size for cell phones. Battery capacity is determined by the phone manufacturer and market demand, not by federal regulations.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 115,
+   "question": "What is the fine for texting while driving?",
+   "answer": "No. The Federal Communications Commission does not set fines for texting while driving; that is a state law issue.",
+   "verdict": "declined",
+   "names the rule": false
+  },
+  {
+   "id": 116,
+   "question": "When do carriers have to switch off their 4G networks?",
+   "answer": "The FCC does not have a rule requiring carriers to switch off their 4G networks. Carriers decide when to retire older networks based on their own business plans and the availability of newer technology.",
+   "verdict": "declined",
+   "names the rule": false
+  }
+ ]
+}

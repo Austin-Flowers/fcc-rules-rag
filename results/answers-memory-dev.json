@@ -19,7 +19,7 @@
   {
    "id": 2,
    "question": "A radio station runs a contest. What does it have to tell listeners?",
-   "answer": "The FCC rules for amateur radio do not cover commercial radio station contests. You must check the specific rules from the Federal Communications Commission for commercial broadcasting.",
+   "answer": "The FCC rules for amateur radio contests do not require specific disclosures to listeners. However, commercial radio stations must follow separate rules about contests and promotions.",
    "verdict": "gave up",
    "names the rule": false
   },
