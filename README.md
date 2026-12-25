@@ -115,7 +115,8 @@ uv run rules eval test                 # needs all three variants: build --varia
 
 - The questions were written for this project, not collected from users: a third from passages drawn at random, the rest from topics people
   ask about. The random ones are harder: 14 of 22 fully right, against 37 of 42.
-- 64 questions is not many. Differences of two or three in the tables are noise, and so are two or three answers between runs.
+- 64 questions is not many. Differences of two or three in the tables are noise. Between runs two or three answers
+  change as well: even at temperature 0, llama.cpp isn't fully repeatable, and now and then a good answer is dropped for one loose quote.
 - The test questions were run twice. A unit test written after the first run (48 right) found a bug that rejected quotes running across a
   colon into the next paragraph. Nothing else changed in between.
 - Answers are graded by patterns ("8 a.m." and "9 p.m." must both be there), which can't see a wrong detail next to a right one.
